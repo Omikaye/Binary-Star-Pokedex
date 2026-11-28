@@ -36,6 +36,14 @@ export function formatShopPrice(price) {
   return typeof price === 'number' && isFinite(price) ? '$' + price.toLocaleString('en-US') : '';
 }
 
+export function parseShopMoveName(item) {
+  const name = String(item || '').trim();
+  const tutorMatch = name.match(/^Tutor:\s*(.+)$/i);
+  if (tutorMatch) return tutorMatch[1].trim();
+  const tmMatch = name.match(/^TM\d+\s*\((.+)\)$/i);
+  return tmMatch ? tmMatch[1].trim() : '';
+}
+
 // Splits a ShopInfo string into shop items (source order, duplicates removed) with prices from the item data.
 export function parseShopInfo(shopInfo, items) {
   const seen = new Set();
@@ -70,7 +78,7 @@ export function parseShopEntries(entries, items) {
       const itemData = (items || {})[toKey(name.replace(/\s*\(\d+\)$/, ''))];
       price = formatShopPrice(itemData && itemData.buyPrice) || 'Unpriced';
     }
-    group.items.push({ item: name, price });
+    group.items.push({ item: name, price, move: parseShopMoveName(name) });
   }
   return groups;
 }

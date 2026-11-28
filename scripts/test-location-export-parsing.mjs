@@ -1,6 +1,6 @@
 import assert from 'node:assert';
 import fs from 'node:fs';
-import { splitExportEncounterPokemon, parseShopInfo, parseShopEntries } from '../js/location-export-parsing.mjs';
+import { splitExportEncounterPokemon, parseShopInfo, parseShopEntries, parseShopMoveName } from '../js/location-export-parsing.mjs';
 
 const mons = splitExportEncounterPokemon('Yungoos [10%], Rattata 1 [10%] (Rattata), Pikipek');
 assert.deepStrictEqual(mons[0], { name: 'Yungoos', chance: 10, sos: [] });
@@ -20,4 +20,7 @@ const groups = parseShopEntries([
 assert.deepStrictEqual(groups.map(g => g.name), ['A', 'B']);
 assert.deepStrictEqual(groups[0].items.map(i => i.price), ['$1,200', 'Unpriced']);
 assert.strictEqual(groups[1].items[0].price, 'Free');
+assert.strictEqual(parseShopMoveName('Tutor: Snore'), 'Snore');
+assert.strictEqual(parseShopMoveName('TM33 (Water Pulse)'), 'Water Pulse');
+assert.strictEqual(parseShopMoveName('Ultra Ball'), '');
 console.log('✓ location export parsing tests passed');
