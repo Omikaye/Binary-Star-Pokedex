@@ -666,7 +666,8 @@ window.PokedexLocationPanel = PokedexResultPanel.extend({
 
     // ── Shops ──
     var hasShopTables = loc.shopTables && loc.shopTables.length;
-    var hasLegacyShops = loc.shops && loc.shops.length;
+    var shopGroups = (loc.shopGroups && loc.shopGroups.length) ? loc.shopGroups : ((loc.shops && loc.shops.length) ? [{ name: '', items: loc.shops }] : []);
+    var hasLegacyShops = shopGroups.length > 0;
     buf += '<div class="loc-section loc-section-shops" style="' + secStyle('#ffe082', '#ffa000') + '">';
     buf += '<h3 style="margin-top:0;color:#e65100">Shops</h3>';
     if (!hasShopTables && !hasLegacyShops) {
@@ -722,10 +723,13 @@ window.PokedexLocationPanel = PokedexResultPanel.extend({
       }
       // Legacy shops
       if (hasLegacyShops) {
+       for (var sgi = 0; sgi < shopGroups.length; sgi++) {
+        var shopGroupItems = shopGroups[sgi].items;
+        if (shopGroups[sgi].name) buf += '<h4 style="margin:8px 0 4px">' + escapeHTML(shopGroups[sgi].name) + '</h4>';
         buf += '<table class="utilitable" style="width:100%;margin-bottom:8px">';
         buf += '<thead><tr><th style="width:28px"></th><th style="text-align:left">Item</th><th style="width:110px;text-align:center">Price</th></tr></thead><tbody>';
-        for (var si = 0; si < loc.shops.length; si++) {
-          var sh = loc.shops[si];
+        for (var si = 0; si < shopGroupItems.length; si++) {
+          var sh = shopGroupItems[si];
           var tmMatchLS = sh.item.match(/^(TM\d+)\s*\((.+)\)$/);
           var baseShopItemLS = sh.item.replace(/\s*\(\d+\)$/, '');
           var shopItemIdLS = toID(baseShopItemLS);
@@ -757,6 +761,7 @@ window.PokedexLocationPanel = PokedexResultPanel.extend({
           buf += '</td><td style="text-align:center">' + escapeHTML(sh.price || '') + '</td></tr>';
         }
         buf += '</tbody></table>';
+       }
       }
     }
     buf += '</div>';

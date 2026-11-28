@@ -16,7 +16,7 @@ import LocationExport from "../data/location_export.json";
 import TrainerSprites from "../data/trainer-sprites.json";
 import TrainerSpriteLinks from "../data/trainer-sprite-links.json";
 import BattleTags from "../data/battle-tags.json";
-import { splitExportEncounterPokemon, parseShopInfo } from "./location-export-parsing.mjs";
+import { splitExportEncounterPokemon, parseShopInfo, parseShopEntries } from "./location-export-parsing.mjs";
 import ShopTablesJson from "../data/shop-tables.json";
 import BaseGameLearnsets from "../data/BaseGameLearnsets.json";
 import PartySpriteFiles from "../data/party-sprite-files.json";
@@ -405,8 +405,15 @@ window.Locations = (LocationExport.Locations || []).map(location => {
     })),
     trainers: [],
     bossTrainers: [],
-    shops: (location.Shops || []).filter(name => exportShops[name]).flatMap(name => exportShops[name]),
-    shopTables: (location.Shops || []).filter(name => !exportShops[name]),
+    shopGroups: [
+      ...parseShopEntries((location.Shops || []).filter(shop => shop && typeof shop === 'object'), BattleItems),
+      ...(location.Shops || []).filter(name => typeof name === 'string' && exportShops[name]).map(name => ({ name, items: exportShops[name] })),
+    ],
+    shops: [
+      ...parseShopEntries((location.Shops || []).filter(shop => shop && typeof shop === 'object'), BattleItems),
+      ...(location.Shops || []).filter(name => typeof name === 'string' && exportShops[name]).map(name => ({ name, items: exportShops[name] })),
+    ].flatMap(group => group.items),
+    shopTables: (location.Shops || []).filter(name => typeof name === 'string' && !exportShops[name]),
     items: (location.Items || []).map(item => ({
       item: item.Item || '',
       quantity: item.Quantity || 1,

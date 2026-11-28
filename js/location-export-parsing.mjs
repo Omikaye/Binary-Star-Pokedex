@@ -49,3 +49,28 @@ export function parseShopInfo(shopInfo, items) {
   }
   return shopItems;
 }
+
+// Groups new-format shop entries ({ ShopName, Item, Price }) by shop name (source order).
+// Missing prices fall back to the detected item's default price, else "Unpriced".
+export function parseShopEntries(entries, items) {
+  const groups = [];
+  const byName = new Map();
+  for (const entry of entries || []) {
+    const shopName = String(entry.ShopName || '').trim() || 'Shop';
+    const name = String(entry.Item || '').trim();
+    if (!name) continue;
+    let group = byName.get(shopName);
+    if (!group) {
+      group = { name: shopName, items: [] };
+      byName.set(shopName, group);
+      groups.push(group);
+    }
+    let price = String(entry.Price == null ? '' : entry.Price).trim();
+    if (!price) {
+      const itemData = (items || {})[toKey(name.replace(/\s*\(\d+\)$/, ''))];
+      price = formatShopPrice(itemData && itemData.buyPrice) || 'Unpriced';
+    }
+    group.items.push({ item: name, price });
+  }
+  return groups;
+}
