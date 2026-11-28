@@ -321,7 +321,146 @@
       "Weather": "Clear",
       "Description": "Formerly was part of Route 1, now this is its own location. | Scatterbug found here will evolve into Marine Pattern Vivillon | Every Pokemart has items with a number in parentheses. That is the number of trials needed to unlock that item. So an item with \u0022(2)\u0022 will unlock after completing two Totem battles.",
       "LocationNumber": 4,
-      "Shops": [],
+      "Shops": [
+        {
+          "Index": "1",
+          "Item": "Poke Ball",
+          "Price": "$200",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "2",
+          "Item": "Nest Ball",
+          "Price": "$1,000",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "3",
+          "Item": "Heal Ball",
+          "Price": "$100",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "4",
+          "Item": "Heart Scale",
+          "Price": "$10",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "5",
+          "Item": "Max Repel",
+          "Price": "$10",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "6",
+          "Item": "Max Elixir",
+          "Price": "$400",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "7",
+          "Item": "Poke Doll",
+          "Price": "$600",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "8",
+          "Item": "Rare Candy",
+          "Price": "$3,150",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "9",
+          "Item": "Shiny Charm",
+          "Price": "$250,000",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "10",
+          "Item": "Adrenaline Orb (1)",
+          "Price": "$870",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "11",
+          "Item": "Great Ball (1)",
+          "Price": "$600",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "12",
+          "Item": "Escape Rope (1)",
+          "Price": "$180",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "13",
+          "Item": "B.F.F. Heart (2)",
+          "Price": "$3,150",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "14",
+          "Item": "Moldy Cookie (2)",
+          "Price": "$2,650",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "15",
+          "Item": "Net Ball (3)",
+          "Price": "$870",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "16",
+          "Item": "Dusk Ball (3)",
+          "Price": "$1,300",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "17",
+          "Item": "Blue Box (4) remove me",
+          "Price": "$25,000",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "18",
+          "Item": "Pink Box (4) remove me",
+          "Price": "$25,000",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "19",
+          "Item": "Quick Ball (5)",
+          "Price": "$1,500",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "20",
+          "Item": "Ultra Ball (5)",
+          "Price": "$1,200",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "21",
+          "Item": "PP Max (6)",
+          "Price": "$250",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "22",
+          "Item": "Master Ball (7)",
+          "Price": "$100,000",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "23",
+          "Item": "Move Relearner",
+          "Price": "1 Heart Scale",
+          "ShopName": "Poke Mart"
+        }
+      ],
       "Trainers": [
         {
           "TrainerId": 512,
@@ -359,8 +498,8 @@
       ],
       "Items": [
         {
-          "Item": "",
-          "Quantity": "",
+          "Item": "Gold Bottle Cap",
+          "Quantity": "1",
           "Method": "From Meowth the first time the player sleeps in their bed after getting their hat and Bag"
         },
         {
@@ -369,7 +508,7 @@
           "Method": "On the sand on the east end of the beach, behind the Youngster"
         },
         {
-          "Item": "Pok\u00E9 Ball",
+          "Item": "Poke Ball",
           "Quantity": "1",
           "Method": "Random gift from the player\u0027s mom when first healing with her each day, after the capture tutorial (~90% chance) (daily)"
         },
@@ -674,8 +813,8 @@
       ],
       "Items": [
         {
-          "Item": "Potion",
-          "Quantity": "1",
+          "Item": "Float Stone",
+          "Quantity": "10",
           "Method": "From a woman northeast of the yellow truck"
         },
         {
@@ -694,9 +833,9 @@
           "Method": "On the beach, by the northwestern-most palm tree (hidden) (regenerates occasionally)"
         },
         {
-          "Item": "",
-          "Quantity": "1",
-          "Method": "Received from a Beauty by helping her Corsola on the beach next to the southeastern ramp, after clearing Lana\u0027s trial (Change to mega stone)"
+          "Item": "Mild Mint",
+          "Quantity": "10",
+          "Method": "(CHANGE) Received from a Beauty by helping her Corsola on the beach next to the southeastern ramp, after clearing Lana\u0027s trial"
         },
         {
           "Item": "Icicle Plate",
@@ -712,8 +851,324 @@
       "Description": "Scatterbug found here will evolve into Modern Pattern Vivillon | The Move Deleter is in the Pokemon Center | The mall opens after defeating Kahuna Hala. The plate shop within the mall only opens after defeating Kahuna Nanu. The move tutors here require your Pokemon to be max friendship. To do this, you can purchase B.F.F. Hearts in any Pokemon Center after defeating Totem Araquanid.",
       "LocationNumber": 7,
       "Shops": [
-        "No Trials",
-        "Hau\u0027oli City [X Items]"
+        {
+          "Index": "1",
+          "Item": "Poke Ball",
+          "Price": "$200",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "2",
+          "Item": "Nest Ball",
+          "Price": "$1,000",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "3",
+          "Item": "Heal Ball",
+          "Price": "$100",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "4",
+          "Item": "Heart Scale",
+          "Price": "$10",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "5",
+          "Item": "Max Repel",
+          "Price": "$10",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "6",
+          "Item": "Max Elixir",
+          "Price": "$400",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "7",
+          "Item": "Poke Doll",
+          "Price": "$600",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "8",
+          "Item": "Rare Candy",
+          "Price": "$3,150",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "9",
+          "Item": "Shiny Charm",
+          "Price": "$250,000",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "10",
+          "Item": "Adrenaline Orb (1)",
+          "Price": "$870",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "11",
+          "Item": "Great Ball (1)",
+          "Price": "$600",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "12",
+          "Item": "Escape Rope (1)",
+          "Price": "$180",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "13",
+          "Item": "B.F.F. Heart (2)",
+          "Price": "$3,150",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "14",
+          "Item": "Moldy Cookie (2)",
+          "Price": "$2,650",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "15",
+          "Item": "Net Ball (3)",
+          "Price": "$870",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "16",
+          "Item": "Dusk Ball (3)",
+          "Price": "$1,300",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "17",
+          "Item": "Blue Box (4) remove me",
+          "Price": "$25,000",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "18",
+          "Item": "Pink Box (4) remove me",
+          "Price": "$25,000",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "19",
+          "Item": "Quick Ball (5)",
+          "Price": "$1,500",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "20",
+          "Item": "Ultra Ball (5)",
+          "Price": "$1,200",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "21",
+          "Item": "PP Max (6)",
+          "Price": "$250",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "22",
+          "Item": "Master Ball (7)",
+          "Price": "$100,000",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "23",
+          "Item": "Move Relearner",
+          "Price": "1 Heart Scale",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "24",
+          "Item": "Move Deleter",
+          "Price": "Free",
+          "ShopName": "Hau\u0027oli Pokecenter"
+        },
+        {
+          "Index": "25",
+          "Item": "Cheri Berry",
+          "Price": "$200",
+          "ShopName": "Hau\u0027oli Pokecenter"
+        },
+        {
+          "Index": "26",
+          "Item": "Chesto Berry",
+          "Price": "$200",
+          "ShopName": "Hau\u0027oli Pokecenter"
+        },
+        {
+          "Index": "27",
+          "Item": "Pecha Berry",
+          "Price": "$200",
+          "ShopName": "Hau\u0027oli Pokecenter"
+        },
+        {
+          "Index": "28",
+          "Item": "Rawst Berry",
+          "Price": "$200",
+          "ShopName": "Hau\u0027oli Pokecenter"
+        },
+        {
+          "Index": "29",
+          "Item": "Aspear Berry",
+          "Price": "$200",
+          "ShopName": "Hau\u0027oli Pokecenter"
+        },
+        {
+          "Index": "30",
+          "Item": "Persim Berry",
+          "Price": "$200",
+          "ShopName": "Hau\u0027oli Pokecenter"
+        },
+        {
+          "Index": "31",
+          "Item": "Leppa Berry",
+          "Price": "$200",
+          "ShopName": "Hau\u0027oli Pokecenter"
+        },
+        {
+          "Index": "32",
+          "Item": "Micle Berry",
+          "Price": "$200",
+          "ShopName": "Hau\u0027oli Pokecenter"
+        },
+        {
+          "Index": "33",
+          "Item": "Max 1 IV",
+          "Price": "Bottle Cap",
+          "ShopName": "Hau\u0027oli Mall"
+        },
+        {
+          "Index": "34",
+          "Item": "Max ALL IVs",
+          "Price": "Gold Bottle Cap",
+          "ShopName": "Hau\u0027oli Mall"
+        },
+        {
+          "Index": "35",
+          "Item": "Adamant Orb",
+          "Price": "$10,000",
+          "ShopName": "Hau\u0027oli Mall"
+        },
+        {
+          "Index": "36",
+          "Item": "Lustrous Orb",
+          "Price": "$10,000",
+          "ShopName": "Hau\u0027oli Mall"
+        },
+        {
+          "Index": "37",
+          "Item": "Griseous Orb",
+          "Price": "$10,000",
+          "ShopName": "Hau\u0027oli Mall"
+        },
+        {
+          "Index": "38",
+          "Item": "Red Orb",
+          "Price": "$10,000",
+          "ShopName": "Hau\u0027oli Mall"
+        },
+        {
+          "Index": "39",
+          "Item": "Blue Orb",
+          "Price": "$10,000",
+          "ShopName": "Hau\u0027oli Mall"
+        },
+        {
+          "Index": "40",
+          "Item": "Sky Plate",
+          "Price": "$10,000",
+          "ShopName": "Hau\u0027oli Mall"
+        },
+        {
+          "Index": "41",
+          "Item": "Zap Plate",
+          "Price": "$10,000",
+          "ShopName": "Hau\u0027oli Mall"
+        },
+        {
+          "Index": "42",
+          "Item": "Stone Plate",
+          "Price": "$10,000",
+          "ShopName": "Hau\u0027oli Mall"
+        },
+        {
+          "Index": "43",
+          "Item": "Iron Plate",
+          "Price": "$10,000",
+          "ShopName": "Hau\u0027oli Mall"
+        },
+        {
+          "Index": "44",
+          "Item": "Fist Plate",
+          "Price": "$10,000",
+          "ShopName": "Hau\u0027oli Mall"
+        },
+        {
+          "Index": "45",
+          "Item": "Dread Plate",
+          "Price": "$10,000",
+          "ShopName": "Hau\u0027oli Mall"
+        },
+        {
+          "Index": "46",
+          "Item": "Splash Plate",
+          "Price": "$10,000",
+          "ShopName": "Hau\u0027oli Mall"
+        },
+        {
+          "Index": "47",
+          "Item": "Pixie Plate",
+          "Price": "$10,000",
+          "ShopName": "Hau\u0027oli Mall"
+        },
+        {
+          "Index": "48",
+          "Item": "Grass Pledge",
+          "Price": "Free",
+          "ShopName": "Hau\u0027oli Mall Move Tutor"
+        },
+        {
+          "Index": "49",
+          "Item": "Fire Pledge",
+          "Price": "Free",
+          "ShopName": "Hau\u0027oli Mall Move Tutor"
+        },
+        {
+          "Index": "50",
+          "Item": "Water Pledge",
+          "Price": "Free",
+          "ShopName": "Hau\u0027oli Mall Move Tutor"
+        },
+        {
+          "Index": "51",
+          "Item": "Frenzy Plant",
+          "Price": "Free",
+          "ShopName": "Hau\u0027oli Mall Move Tutor"
+        },
+        {
+          "Index": "52",
+          "Item": "Blast Burn",
+          "Price": "Free",
+          "ShopName": "Hau\u0027oli Mall Move Tutor"
+        },
+        {
+          "Index": "53",
+          "Item": "Hydro Cannon",
+          "Price": "Free",
+          "ShopName": "Hau\u0027oli Mall Move Tutor"
+        }
       ],
       "Trainers": [
         {
@@ -1251,8 +1706,216 @@
       "Description": "",
       "LocationNumber": 9,
       "Shops": [
-        "1 Trial",
-        "Route 2 [Misc]"
+        {
+          "Index": "1",
+          "Item": "Poke Ball",
+          "Price": "$200",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "2",
+          "Item": "Nest Ball",
+          "Price": "$1,000",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "3",
+          "Item": "Heal Ball",
+          "Price": "$100",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "4",
+          "Item": "Heart Scale",
+          "Price": "$10",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "5",
+          "Item": "Max Repel",
+          "Price": "$10",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "6",
+          "Item": "Max Elixir",
+          "Price": "$400",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "7",
+          "Item": "Poke Doll",
+          "Price": "$600",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "8",
+          "Item": "Rare Candy",
+          "Price": "$3,150",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "9",
+          "Item": "Shiny Charm",
+          "Price": "$250,000",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "10",
+          "Item": "Adrenaline Orb (1)",
+          "Price": "$870",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "11",
+          "Item": "Great Ball (1)",
+          "Price": "$600",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "12",
+          "Item": "Escape Rope (1)",
+          "Price": "$180",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "13",
+          "Item": "B.F.F. Heart (2)",
+          "Price": "$3,150",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "14",
+          "Item": "Moldy Cookie (2)",
+          "Price": "$2,650",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "15",
+          "Item": "Net Ball (3)",
+          "Price": "$870",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "16",
+          "Item": "Dusk Ball (3)",
+          "Price": "$1,300",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "17",
+          "Item": "Blue Box (4) remove me",
+          "Price": "$25,000",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "18",
+          "Item": "Pink Box (4) remove me",
+          "Price": "$25,000",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "19",
+          "Item": "Quick Ball (5)",
+          "Price": "$1,500",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "20",
+          "Item": "Ultra Ball (5)",
+          "Price": "$1,200",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "21",
+          "Item": "PP Max (6)",
+          "Price": "$250",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "22",
+          "Item": "Master Ball (7)",
+          "Price": "$100,000",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "23",
+          "Item": "Move Relearner",
+          "Price": "1 Heart Scale",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "24",
+          "Item": "Ring Target",
+          "Price": "",
+          "ShopName": "Route 2 Pokecenter"
+        },
+        {
+          "Index": "25",
+          "Item": "Gentle Mint",
+          "Price": "",
+          "ShopName": "Route 2 Pokecenter"
+        },
+        {
+          "Index": "26",
+          "Item": "Lax Mint",
+          "Price": "",
+          "ShopName": "Route 2 Pokecenter"
+        },
+        {
+          "Index": "27",
+          "Item": "Mental Herb",
+          "Price": "",
+          "ShopName": "Route 2 Pokecenter"
+        },
+        {
+          "Index": "28",
+          "Item": "Enigma Berry",
+          "Price": "",
+          "ShopName": "Route 2 Pokecenter"
+        },
+        {
+          "Index": "29",
+          "Item": "Kee Berry",
+          "Price": "",
+          "ShopName": "Route 2 Pokecenter"
+        },
+        {
+          "Index": "30",
+          "Item": "Maranga Berry",
+          "Price": "",
+          "ShopName": "Route 2 Pokecenter"
+        },
+        {
+          "Index": "31",
+          "Item": "Jaboca Berry",
+          "Price": "",
+          "ShopName": "Route 2 Pokecenter"
+        },
+        {
+          "Index": "32",
+          "Item": "Rowap Berry",
+          "Price": "",
+          "ShopName": "Route 2 Pokecenter"
+        },
+        {
+          "Index": "33",
+          "Item": "Ganlon Berry",
+          "Price": "",
+          "ShopName": "Route 2 Pokecenter"
+        },
+        {
+          "Index": "34",
+          "Item": "Apicot Berry",
+          "Price": "",
+          "ShopName": "Route 2 Pokecenter"
+        },
+        {
+          "Index": "35",
+          "Item": "Everstone",
+          "Price": "",
+          "ShopName": "Route 2 Pokecenter"
+        }
       ],
       "Trainers": [
         {
@@ -1334,8 +1997,8 @@
           "Method": "Near the ledge near the Hau\u0027oli Cemetery entrance"
         },
         {
-          "Item": "Fluffy Tail",
-          "Quantity": "100",
+          "Item": "Berry Juice",
+          "Quantity": "1",
           "Method": "In the northwest corner of the motel area"
         },
         {
@@ -1344,8 +2007,8 @@
           "Method": "South of truck against the west fence of the motel area (hidden)"
         },
         {
-          "Item": "Full Incense",
-          "Quantity": "1",
+          "Item": "Nest Ball",
+          "Quantity": "2",
           "Method": "From a Collector in the motel room"
         },
         {
@@ -1359,14 +2022,14 @@
           "Method": "From the man by Guzma\u0027s house after finding his Alolan Meowth"
         },
         {
-          "Item": "Nugget",
-          "Quantity": "1",
-          "Method": "Held by Chomper, a Rockruff-Midnight the player can receive in a trade if they give a Happiny."
-        },
-        {
           "Item": "Balm Mushroom",
           "Quantity": "1",
           "Method": "From the man by Guzma\u0027s house after finding his Alolan Meowth"
+        },
+        {
+          "Item": "Serious Mint (CHANGE)",
+          "Quantity": "1",
+          "Method": "Held by Chomper, a Rockruff-Midnight the player can receive in a trade if they give a Happiny."
         },
         {
           "Item": "Level Ball",
@@ -1496,13 +2159,13 @@
       ],
       "Items": [
         {
-          "Item": "Lum Berry",
-          "Quantity": "2",
+          "Item": "Oran Berry",
+          "Quantity": "1",
           "Method": "From the old man"
         },
         {
-          "Item": "Chilan Berry",
-          "Quantity": "2",
+          "Item": "Sitrus Berry",
+          "Quantity": "1",
           "Method": "From the old man if the player wants to become a Berry Master and has a Persim Berry"
         },
         {
@@ -1511,7 +2174,7 @@
           "Method": "In the northeast corner, behind the house"
         },
         {
-          "Item": "Lucky Egg",
+          "Item": "Nugget",
           "Quantity": "1",
           "Method": "From the Delibird by the couch inside the house"
         },
@@ -1606,14 +2269,6 @@
           "Route": 3,
           "Tags": "Optional",
           "Description": "Reward: Thunder Wave TM"
-        },
-        {
-          "TrainerId": 444,
-          "Trainer": "Grunt Ed",
-          "Class": "Team Skull",
-          "Route": 5,
-          "Tags": "Story, Tag Battle",
-          "Description": "Partnered with Grunt DD in a Tag Battle versus the player and Hau"
         }
       ],
       "WildEncounters": [
@@ -1685,7 +2340,180 @@
       "Description": "The \u0022School Mysteries\u0022 sidequest begins here. Speak to the youngster here after defeating Kahuna Hala, then go to the Schoolyard at night to begin.",
       "LocationNumber": 12,
       "Shops": [
-        "Big Wave Beach"
+        {
+          "Index": "1",
+          "Item": "Tutor: Snore",
+          "Price": "Free",
+          "ShopName": "Big Wave Beach Tutor"
+        },
+        {
+          "Index": "2",
+          "Item": "Tutor: Echoed Voice",
+          "Price": "Free",
+          "ShopName": "Big Wave Beach Tutor"
+        },
+        {
+          "Index": "3",
+          "Item": "Tutor: Fling",
+          "Price": "Free",
+          "ShopName": "Big Wave Beach Tutor"
+        },
+        {
+          "Index": "4",
+          "Item": "Tutor: Heal Bell",
+          "Price": "Free",
+          "ShopName": "Big Wave Beach Tutor"
+        },
+        {
+          "Index": "5",
+          "Item": "Tutor: Quash",
+          "Price": "Free",
+          "ShopName": "Big Wave Beach Tutor"
+        },
+        {
+          "Index": "6",
+          "Item": "Tutor: Substitute",
+          "Price": "Free",
+          "ShopName": "Big Wave Beach Tutor"
+        },
+        {
+          "Index": "7",
+          "Item": "Tutor: Sunny Day",
+          "Price": "Free",
+          "ShopName": "Big Wave Beach Tutor"
+        },
+        {
+          "Index": "8",
+          "Item": "Tutor: Rain Dance",
+          "Price": "Free",
+          "ShopName": "Big Wave Beach Tutor"
+        },
+        {
+          "Index": "9",
+          "Item": "Tutor: Sandstorm",
+          "Price": "Free",
+          "ShopName": "Big Wave Beach Tutor"
+        },
+        {
+          "Index": "10",
+          "Item": "Tutor: Snowscape",
+          "Price": "Free",
+          "ShopName": "Big Wave Beach Tutor"
+        },
+        {
+          "Index": "11",
+          "Item": "Tutor: Electric Terrain",
+          "Price": "Free",
+          "ShopName": "Big Wave Beach Tutor"
+        },
+        {
+          "Index": "12",
+          "Item": "Tutor: Grassy Terrain",
+          "Price": "Free",
+          "ShopName": "Big Wave Beach Tutor"
+        },
+        {
+          "Index": "13",
+          "Item": "Tutor: Misty Terrain",
+          "Price": "Free",
+          "ShopName": "Big Wave Beach Tutor"
+        },
+        {
+          "Index": "14",
+          "Item": "Tutor: Psychic Terrain",
+          "Price": "Free",
+          "ShopName": "Big Wave Beach Tutor"
+        },
+        {
+          "Index": "15",
+          "Item": "AloRaticatite",
+          "Price": "1",
+          "ShopName": "Beach BP Shop"
+        },
+        {
+          "Index": "16",
+          "Item": "Gumshoosite",
+          "Price": "1",
+          "ShopName": "Beach BP Shop"
+        },
+        {
+          "Index": "17",
+          "Item": "Lurantite",
+          "Price": "1",
+          "ShopName": "Beach BP Shop"
+        },
+        {
+          "Index": "18",
+          "Item": "Meowstite",
+          "Price": "1",
+          "ShopName": "Beach BP Shop"
+        },
+        {
+          "Index": "19",
+          "Item": "Sablenite",
+          "Price": "1",
+          "ShopName": "Beach BP Shop"
+        },
+        {
+          "Index": "20",
+          "Item": "Audinite",
+          "Price": "1",
+          "ShopName": "Beach BP Shop"
+        },
+        {
+          "Index": "21",
+          "Item": "Beedrillite",
+          "Price": "1",
+          "ShopName": "Beach BP Shop"
+        },
+        {
+          "Index": "22",
+          "Item": "Victreebelite",
+          "Price": "1",
+          "ShopName": "Beach BP Shop"
+        },
+        {
+          "Index": "23",
+          "Item": "Malamarite",
+          "Price": "1",
+          "ShopName": "Beach BP Shop"
+        },
+        {
+          "Index": "24",
+          "Item": "Chimechite",
+          "Price": "1",
+          "ShopName": "Beach BP Shop"
+        },
+        {
+          "Index": "25",
+          "Item": "Excadrite",
+          "Price": "1",
+          "ShopName": "Beach BP Shop"
+        },
+        {
+          "Index": "26",
+          "Item": "Pidgeotite",
+          "Price": "1",
+          "ShopName": "Beach BP Shop"
+        },
+        {
+          "Index": "27",
+          "Item": "Latiosite",
+          "Price": "1",
+          "ShopName": "Beach BP Shop"
+        },
+        {
+          "Index": "28",
+          "Item": "Latiasite",
+          "Price": "1",
+          "ShopName": "Beach BP Shop"
+        },
+        {
+          "Index": "29",
+          "Item": "Darkranite",
+          "Price": "1",
+          "ShopName": "Beach BP Shop"
+        }
       ],
       "Trainers": [
         {
@@ -1925,7 +2753,7 @@
           "Method": "On the land jutting out over the edge (requires Tauros Charge) (hidden)"
         },
         {
-          "Item": "Gumshoosite",
+          "Item": "TM94 (Mega Punch)",
           "Quantity": "1",
           "Method": "At the top of the ledge (requires Tauros Charge)"
         }
@@ -2025,6 +2853,13 @@
           "Area": "Sky Spot",
           "Levels": "Lvl 14-17",
           "Encounters": "Rufflet [30%], Spearow [20%], Vullaby [20%], Bagon [15%], Burmy 1 [15%]"
+        },
+        {
+          "FileNumber": 53,
+          "TableIndex": 6,
+          "Area": "Berry Pile",
+          "Levels": "Lvl 14-18",
+          "Encounters": "Exeggcute [100%] (Crabrawler, Cherubi, Aipom)"
         }
       ],
       "Items": [
@@ -2277,13 +3112,6 @@
         },
         {
           "FileNumber": 53,
-          "TableIndex": 6,
-          "Area": "Berry Pile",
-          "Levels": "Lvl 14-18",
-          "Encounters": "Exeggcute [100%] (Crabrawler, Cherubi, Aipom)"
-        },
-        {
-          "FileNumber": 53,
           "TableIndex": 8,
           "Area": "Fish",
           "Levels": "Lvl 13-17",
@@ -2336,7 +3164,7 @@
           "Method": "North of the line where grass changes to sand on the beach in the southwest of the bay (requires Lapras Paddle or Sharpedo Jet) (hidden) (regenerates occasionally)"
         },
         {
-          "Item": "AloRaticatite",
+          "Item": "King\u0027s Rock",
           "Quantity": "1",
           "Method": "At the southern tip of the beach in the southwest of the bay (requires Lapras Paddle or Sharpedo Jet)"
         }
@@ -2356,7 +3184,7 @@
           "TableIndex": 0,
           "Area": "Walking",
           "Levels": "Lvl 16-19",
-          "Encounters": "Carbink [10%] (Sableye), Roggenrola [10%] (Slugma), Wynaut [10%], Woobat [10%] (Zubat), Cleffa [10%] (Clefairy), Axew [10%] (Gible), Aron [10%], Onix [10%], Sableye [10%], Mawile [10%]"
+          "Encounters": "Carbink [2%] (Sableye), Roggenrola [15%] (Slugma), Wynaut [12%], Woobat [15%] (Zubat), Cleffa [12%] (Clefairy), Axew [12%] (Gible), Aron [12%], Onix [10%], Sableye [5%], Mawile [5%]"
         },
         {
           "FileNumber": 229,
@@ -2467,10 +3295,207 @@
     {
       "LocationName": "Heahea Beach",
       "Weather": "Clear",
-      "Description": "Oak is here. He will take Totem Stickers and exchange them for rare Pokemon. | !!!!Locations on this island forward need their items double checked!!!!!",
+      "Description": "Oak is here. He will take Totem Stickers and exchange them for rare Pokemon.",
       "LocationNumber": 22,
       "Shops": [
-        "Heahea Beach"
+        {
+          "Index": "1",
+          "Item": "False Swipe",
+          "Price": "0",
+          "ShopName": "Heahea Beach Tutor"
+        },
+        {
+          "Index": "2",
+          "Item": "Thief",
+          "Price": "0",
+          "ShopName": "Heahea Beach Tutor"
+        },
+        {
+          "Index": "3",
+          "Item": "Covet",
+          "Price": "0",
+          "ShopName": "Heahea Beach Tutor"
+        },
+        {
+          "Index": "4",
+          "Item": "Smack Down",
+          "Price": "0",
+          "ShopName": "Heahea Beach Tutor"
+        },
+        {
+          "Index": "5",
+          "Item": "Infestation",
+          "Price": "0",
+          "ShopName": "Heahea Beach Tutor"
+        },
+        {
+          "Index": "6",
+          "Item": "Ally Switch",
+          "Price": "0",
+          "ShopName": "Heahea Beach Tutor"
+        },
+        {
+          "Index": "7",
+          "Item": "Embargo",
+          "Price": "0",
+          "ShopName": "Heahea Beach Tutor"
+        },
+        {
+          "Index": "8",
+          "Item": "Gravity",
+          "Price": "0",
+          "ShopName": "Heahea Beach Tutor"
+        },
+        {
+          "Index": "9",
+          "Item": "Double Team",
+          "Price": "0",
+          "ShopName": "Heahea Beach Tutor"
+        },
+        {
+          "Index": "10",
+          "Item": "Tailwind",
+          "Price": "0",
+          "ShopName": "Heahea Beach Tutor"
+        },
+        {
+          "Index": "11",
+          "Item": "Telekinesis",
+          "Price": "0",
+          "ShopName": "Heahea Beach Tutor"
+        },
+        {
+          "Index": "12",
+          "Item": "Magnet Rise",
+          "Price": "0",
+          "ShopName": "Heahea Beach Tutor"
+        },
+        {
+          "Index": "13",
+          "Item": "Tickle",
+          "Price": "0",
+          "ShopName": "Heahea Beach Tutor"
+        },
+        {
+          "Index": "14",
+          "Item": "Confide",
+          "Price": "0",
+          "ShopName": "Heahea Beach Tutor"
+        },
+        {
+          "Index": "15",
+          "Item": "Stealth Rock",
+          "Price": "0",
+          "ShopName": "Heahea Beach Tutor"
+        },
+        {
+          "Index": "16",
+          "Item": "Sticky Web",
+          "Price": "0",
+          "ShopName": "Heahea Beach Tutor"
+        },
+        {
+          "Index": "17",
+          "Item": "Terrain Pulse",
+          "Price": "0",
+          "ShopName": "Heahea Beach Tutor"
+        },
+        {
+          "Index": "18",
+          "Item": "Psychic Noise",
+          "Price": "0",
+          "ShopName": "Heahea Beach Tutor"
+        },
+        {
+          "Index": "19",
+          "Item": "AloRaticatite",
+          "Price": "1",
+          "ShopName": "Beach BP Shop"
+        },
+        {
+          "Index": "20",
+          "Item": "Gumshoosite",
+          "Price": "1",
+          "ShopName": "Beach BP Shop"
+        },
+        {
+          "Index": "21",
+          "Item": "Lurantite",
+          "Price": "1",
+          "ShopName": "Beach BP Shop"
+        },
+        {
+          "Index": "22",
+          "Item": "Meowstite",
+          "Price": "1",
+          "ShopName": "Beach BP Shop"
+        },
+        {
+          "Index": "23",
+          "Item": "Sablenite",
+          "Price": "1",
+          "ShopName": "Beach BP Shop"
+        },
+        {
+          "Index": "24",
+          "Item": "Audinite",
+          "Price": "1",
+          "ShopName": "Beach BP Shop"
+        },
+        {
+          "Index": "25",
+          "Item": "Beedrillite",
+          "Price": "1",
+          "ShopName": "Beach BP Shop"
+        },
+        {
+          "Index": "26",
+          "Item": "Victreebelite",
+          "Price": "1",
+          "ShopName": "Beach BP Shop"
+        },
+        {
+          "Index": "27",
+          "Item": "Malamarite",
+          "Price": "1",
+          "ShopName": "Beach BP Shop"
+        },
+        {
+          "Index": "28",
+          "Item": "Chimechite",
+          "Price": "1",
+          "ShopName": "Beach BP Shop"
+        },
+        {
+          "Index": "29",
+          "Item": "Excadrite",
+          "Price": "1",
+          "ShopName": "Beach BP Shop"
+        },
+        {
+          "Index": "30",
+          "Item": "Pidgeotite",
+          "Price": "1",
+          "ShopName": "Beach BP Shop"
+        },
+        {
+          "Index": "31",
+          "Item": "Latiosite",
+          "Price": "1",
+          "ShopName": "Beach BP Shop"
+        },
+        {
+          "Index": "32",
+          "Item": "Latiasite",
+          "Price": "1",
+          "ShopName": "Beach BP Shop"
+        },
+        {
+          "Index": "33",
+          "Item": "Darkranite",
+          "Price": "1",
+          "ShopName": "Beach BP Shop"
+        }
       ],
       "Trainers": [],
       "WildEncounters": [],
@@ -2496,9 +3521,9 @@
           "Method": "Held by Gift Porygon"
         },
         {
-          "Item": "Assault Vest",
+          "Item": "Choice Scarf",
           "Quantity": "1",
-          "Method": "Held by gift Castform"
+          "Method": "Held by Gift Castform"
         },
         {
           "Item": "Life Orb",
@@ -2506,17 +3531,17 @@
           "Method": "Held By Gift Rotom"
         },
         {
-          "Item": "Magmarizer",
+          "Item": "Leftovers",
           "Quantity": "1",
-          "Method": "Held By Gift Type Null"
+          "Method": "Held By Gift Meltan"
         },
         {
-          "Item": "Magmarizer",
+          "Item": "Booster Energy",
           "Quantity": "1",
-          "Method": "Held by Gift Poipole"
+          "Method": "Held by Gift Type: Null"
         },
         {
-          "Item": "Magmarizer",
+          "Item": "Zeraorite",
           "Quantity": "1",
           "Method": "Held by Gift Zeraora"
         }
@@ -2572,8 +3597,174 @@
       "Description": "The Name Rater is here, inside the Alola Ferry Terminal",
       "LocationNumber": 23,
       "Shops": [
-        "1 Trial",
-        "Heahea City [TMs]"
+        {
+          "Index": "1",
+          "Item": "Poke Ball",
+          "Price": "$200",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "2",
+          "Item": "Nest Ball",
+          "Price": "$1,000",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "3",
+          "Item": "Heal Ball",
+          "Price": "$100",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "4",
+          "Item": "Heart Scale",
+          "Price": "$10",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "5",
+          "Item": "Max Repel",
+          "Price": "$10",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "6",
+          "Item": "Max Elixir",
+          "Price": "$400",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "7",
+          "Item": "Poke Doll",
+          "Price": "$600",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "8",
+          "Item": "Rare Candy",
+          "Price": "$3,150",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "9",
+          "Item": "Shiny Charm",
+          "Price": "$250,000",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "10",
+          "Item": "Adrenaline Orb (1)",
+          "Price": "$870",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "11",
+          "Item": "Great Ball (1)",
+          "Price": "$600",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "12",
+          "Item": "Escape Rope (1)",
+          "Price": "$180",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "13",
+          "Item": "B.F.F. Heart (2)",
+          "Price": "$3,150",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "14",
+          "Item": "Moldy Cookie (2)",
+          "Price": "$2,650",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "15",
+          "Item": "Net Ball (3)",
+          "Price": "$870",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "16",
+          "Item": "Dusk Ball (3)",
+          "Price": "$1,300",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "17",
+          "Item": "Blue Box (4) remove me",
+          "Price": "$25,000",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "18",
+          "Item": "Pink Box (4) remove me",
+          "Price": "$25,000",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "19",
+          "Item": "Quick Ball (5)",
+          "Price": "$1,500",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "20",
+          "Item": "Ultra Ball (5)",
+          "Price": "$1,200",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "21",
+          "Item": "PP Max (6)",
+          "Price": "$250",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "22",
+          "Item": "Master Ball (7)",
+          "Price": "$100,000",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "23",
+          "Item": "Move Relearner",
+          "Price": "1 Heart Scale",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "24",
+          "Item": "TM16 (Light Screen)",
+          "Price": "$10,000",
+          "ShopName": "Heahea Pokecenter"
+        },
+        {
+          "Index": "25",
+          "Item": "TM17 (Reflect)",
+          "Price": "$10,000",
+          "ShopName": "Heahea Pokecenter"
+        },
+        {
+          "Index": "26",
+          "Item": "TM20 (Flame Charge)",
+          "Price": "$12,000",
+          "ShopName": "Heahea Pokecenter"
+        },
+        {
+          "Index": "27",
+          "Item": "TM33 (Water Pulse)",
+          "Price": "$15,000",
+          "ShopName": "Heahea Pokecenter"
+        },
+        {
+          "Index": "28",
+          "Item": "TM70 (Cold Snap)",
+          "Price": "$24,000",
+          "ShopName": "Heahea Pokecenter"
+        }
       ],
       "Trainers": [
         {
@@ -2651,7 +3842,7 @@
           "Method": "In the Dimensional Research Lab, from a Scientist if the player has Pok\u00E9mon in their Battle Box"
         },
         {
-          "Item": "Beedrillite",
+          "Item": "Magmarizer",
           "Quantity": "1",
           "Method": "In the Dimensional Research Lab, from Professor Burnet after passing Olivia\u0027s grand trial"
         },
@@ -2871,7 +4062,7 @@
     {
       "LocationName": "Pikachu Valley",
       "Weather": "Clear",
-      "Description": "",
+      "Description": "Add \u0022Pikachu or Pikachu-adjacent\u0022 gift egg for beating Pikachu fan.",
       "LocationNumber": 26,
       "Shops": [],
       "Trainers": [
@@ -2922,7 +4113,170 @@
       "Weather": "Sun",
       "Description": "Permanent Harsh Sunlight",
       "LocationNumber": 27,
-      "Shops": [],
+      "Shops": [
+        {
+          "Index": "1",
+          "Item": "Poke Ball",
+          "Price": "$200",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "2",
+          "Item": "Nest Ball",
+          "Price": "$1,000",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "3",
+          "Item": "Heal Ball",
+          "Price": "$100",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "4",
+          "Item": "Heart Scale",
+          "Price": "$10",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "5",
+          "Item": "Max Repel",
+          "Price": "$10",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "6",
+          "Item": "Max Elixir",
+          "Price": "$400",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "7",
+          "Item": "Poke Doll",
+          "Price": "$600",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "8",
+          "Item": "Rare Candy",
+          "Price": "$3,150",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "9",
+          "Item": "Shiny Charm",
+          "Price": "$250,000",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "10",
+          "Item": "Adrenaline Orb (1)",
+          "Price": "$870",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "11",
+          "Item": "Great Ball (1)",
+          "Price": "$600",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "12",
+          "Item": "Escape Rope (1)",
+          "Price": "$180",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "13",
+          "Item": "B.F.F. Heart (2)",
+          "Price": "$3,150",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "14",
+          "Item": "Moldy Cookie (2)",
+          "Price": "$2,650",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "15",
+          "Item": "Net Ball (3)",
+          "Price": "$870",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "16",
+          "Item": "Dusk Ball (3)",
+          "Price": "$1,300",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "17",
+          "Item": "Blue Box (4) remove me",
+          "Price": "$25,000",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "18",
+          "Item": "Pink Box (4) remove me",
+          "Price": "$25,000",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "19",
+          "Item": "Quick Ball (5)",
+          "Price": "$1,500",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "20",
+          "Item": "Ultra Ball (5)",
+          "Price": "$1,200",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "21",
+          "Item": "PP Max (6)",
+          "Price": "$250",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "22",
+          "Item": "Master Ball (7)",
+          "Price": "$100,000",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "23",
+          "Item": "Move Relearner",
+          "Price": "1 Heart Scale",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "24",
+          "Item": "Heat Rock",
+          "Price": "",
+          "ShopName": "Paniola Pokecenter"
+        },
+        {
+          "Index": "25",
+          "Item": "Damp Rock",
+          "Price": "",
+          "ShopName": "Paniola Pokecenter"
+        },
+        {
+          "Index": "26",
+          "Item": "Icy Rock",
+          "Price": "",
+          "ShopName": "Paniola Pokecenter"
+        },
+        {
+          "Index": "27",
+          "Item": "Smooth Rock",
+          "Price": "",
+          "ShopName": "Paniola Pokecenter"
+        }
+      ],
       "Trainers": [
         {
           "TrainerId": 76,
@@ -2975,7 +4329,12 @@
       ],
       "Items": [
         {
-          "Item": "Shell Bell",
+          "Item": "Sassy Mint",
+          "Quantity": "1",
+          "Method": "From Hau after battling him"
+        },
+        {
+          "Item": "Relaxed Mint",
           "Quantity": "1",
           "Method": "From Hau after battling him"
         },
@@ -3035,14 +4394,6 @@
       "Shops": [],
       "Trainers": [
         {
-          "TrainerId": 652,
-          "Trainer": "Dulse",
-          "Class": "Ultra Recon Squad",
-          "Route": 0,
-          "Tags": "",
-          "Description": ""
-        },
-        {
           "TrainerId": 125,
           "Trainer": "Elizabeth",
           "Class": "Madame",
@@ -3088,7 +4439,7 @@
           "Class": "Ultra Recon Squad",
           "Route": 6,
           "Tags": "Story Miniboss",
-          "Description": "This battle needs to replace Dulse 652 in paniola."
+          "Description": ""
         }
       ],
       "WildEncounters": [
@@ -3177,12 +4528,12 @@
           "Method": "East side of the ranch, in the center of the grass field southeast of the Pok\u00E9mon Nursery (hidden)"
         },
         {
-          "Item": "Kangaskhanite",
-          "Quantity": "1",
+          "Item": "Weakness Policy",
+          "Quantity": "3",
           "Method": "East side of the ranch, opposite the grass field southeast of the Pok\u00E9mon Nursery"
         },
         {
-          "Item": "Eviolite",
+          "Item": "Expert Belt",
           "Quantity": "1",
           "Method": "East side of the ranch, from the kid for scaring off the Sudowoodo after defeating Soliera"
         },
@@ -3198,6 +4549,31 @@
         },
         {
           "Item": "Thunder Stone",
+          "Quantity": "1",
+          "Method": "Pok\u00E9mon Nursery, from a Pok\u00E9mon Breeder after showing her an Eevee hatched from an egg (only one of the stones can be chosen)"
+        },
+        {
+          "Item": "Leaf Stone",
+          "Quantity": "1",
+          "Method": "Pok\u00E9mon Nursery, from a Pok\u00E9mon Breeder after showing her an Eevee hatched from an egg (only one of the stones can be chosen)"
+        },
+        {
+          "Item": "Ice Stone",
+          "Quantity": "1",
+          "Method": "Pok\u00E9mon Nursery, from a Pok\u00E9mon Breeder after showing her an Eevee hatched from an egg (only one of the stones can be chosen)"
+        },
+        {
+          "Item": "Shiny Stone",
+          "Quantity": "1",
+          "Method": "Pok\u00E9mon Nursery, from a Pok\u00E9mon Breeder after showing her an Eevee hatched from an egg (only one of the stones can be chosen)"
+        },
+        {
+          "Item": "Sun Stone",
+          "Quantity": "1",
+          "Method": "Pok\u00E9mon Nursery, from a Pok\u00E9mon Breeder after showing her an Eevee hatched from an egg (only one of the stones can be chosen)"
+        },
+        {
+          "Item": "Moon Stone",
           "Quantity": "1",
           "Method": "Pok\u00E9mon Nursery, from a Pok\u00E9mon Breeder after showing her an Eevee hatched from an egg (only one of the stones can be chosen)"
         }
@@ -3218,7 +4594,192 @@
       "Description": "Route 5 is split into 2 zones, North and South, the northern half is only accessible from Route 8, but it is still considered Route 5. | The northern part contains a way to obtain the Poisonium Z early.",
       "LocationNumber": 29,
       "Shops": [
-        "2 Trials"
+        {
+          "Index": "1",
+          "Item": "Poke Ball",
+          "Price": "$200",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "2",
+          "Item": "Nest Ball",
+          "Price": "$1,000",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "3",
+          "Item": "Heal Ball",
+          "Price": "$100",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "4",
+          "Item": "Heart Scale",
+          "Price": "$10",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "5",
+          "Item": "Max Repel",
+          "Price": "$10",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "6",
+          "Item": "Max Elixir",
+          "Price": "$400",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "7",
+          "Item": "Poke Doll",
+          "Price": "$600",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "8",
+          "Item": "Rare Candy",
+          "Price": "$3,150",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "9",
+          "Item": "Shiny Charm",
+          "Price": "$250,000",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "10",
+          "Item": "Adrenaline Orb (1)",
+          "Price": "$870",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "11",
+          "Item": "Great Ball (1)",
+          "Price": "$600",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "12",
+          "Item": "Escape Rope (1)",
+          "Price": "$180",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "13",
+          "Item": "B.F.F. Heart (2)",
+          "Price": "$3,150",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "14",
+          "Item": "Moldy Cookie (2)",
+          "Price": "$2,650",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "15",
+          "Item": "Net Ball (3)",
+          "Price": "$870",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "16",
+          "Item": "Dusk Ball (3)",
+          "Price": "$1,300",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "17",
+          "Item": "Blue Box (4) remove me",
+          "Price": "$25,000",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "18",
+          "Item": "Pink Box (4) remove me",
+          "Price": "$25,000",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "19",
+          "Item": "Quick Ball (5)",
+          "Price": "$1,500",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "20",
+          "Item": "Ultra Ball (5)",
+          "Price": "$1,200",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "21",
+          "Item": "PP Max (6)",
+          "Price": "$250",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "22",
+          "Item": "Master Ball (7)",
+          "Price": "$100,000",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "23",
+          "Item": "Move Relearner",
+          "Price": "1 Heart Scale",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "24",
+          "Item": "Snowball",
+          "Price": "",
+          "ShopName": "Route 5 Pokecenter"
+        },
+        {
+          "Index": "25",
+          "Item": "Luminous Moss",
+          "Price": "",
+          "ShopName": "Route 5 Pokecenter"
+        },
+        {
+          "Index": "26",
+          "Item": "Absorb Bulb",
+          "Price": "",
+          "ShopName": "Route 5 Pokecenter"
+        },
+        {
+          "Index": "27",
+          "Item": "Cell Battery",
+          "Price": "",
+          "ShopName": "Route 5 Pokecenter"
+        },
+        {
+          "Index": "28",
+          "Item": "Red Card",
+          "Price": "",
+          "ShopName": "Route 5 Pokecenter"
+        },
+        {
+          "Index": "29",
+          "Item": "Eject Button",
+          "Price": "",
+          "ShopName": "Route 5 Pokecenter"
+        },
+        {
+          "Index": "30",
+          "Item": "Air Balloon",
+          "Price": "",
+          "ShopName": "Route 5 Pokecenter"
+        },
+        {
+          "Index": "31",
+          "Item": "White Herb",
+          "Price": "",
+          "ShopName": "Route 5 Pokecenter"
+        }
       ],
       "Trainers": [
         {
@@ -3357,14 +4918,29 @@
           "Method": "In the east, at the north end of the rocky crescent ledge"
         },
         {
-          "Item": "Expert Belt",
+          "Item": "Naughty Mint",
           "Quantity": "1",
           "Method": "From Hau after defeating Gladion"
         },
         {
-          "Item": "Audinite",
+          "Item": "Mild Mint",
           "Quantity": "1",
-          "Method": "At the end of a narrow path south of the Pok\u00E9mon Center"
+          "Method": "From Hau after defeating Gladion"
+        },
+        {
+          "Item": "Lonely Mint",
+          "Quantity": "1",
+          "Method": "From Hau after defeating Gladion"
+        },
+        {
+          "Item": "Rash Mint",
+          "Quantity": "1",
+          "Method": "From Hau after defeating Gladion"
+        },
+        {
+          "Item": "Wacan Berry",
+          "Quantity": "20",
+          "Method": "At the end of a narrow path south of the Pokemon Center"
         },
         {
           "Item": "Payapa Berry",
@@ -3383,11 +4959,6 @@
         },
         {
           "Item": "TM96 (Nature Power)",
-          "Quantity": "1",
-          "Method": "From Trial Guide Bronson after defeating him"
-        },
-        {
-          "Item": "TM102 (Terrain Pulse)",
           "Quantity": "1",
           "Method": "From Trial Guide Bronson after defeating him"
         },
@@ -3437,9 +5008,9 @@
           "Method": "(North) At the south end of the highest level, northeast of the Pok\u00E9mon Center"
         },
         {
-          "Item": "TM101 (Flip Turn)",
+          "Item": "TM56 (Icy Wind)",
           "Quantity": "1",
-          "Method": "(North) Northwest of the Pok\u00E9mon Center, past Ace Trainer Alexis (CHANGEME!!!)"
+          "Method": "(North) Northwest of the Pok\u00E9mon Center, past Ace Trainer Alexis"
         }
       ],
       "Statics": [
@@ -3653,8 +5224,8 @@
           "Method": "From Lana after completing the trial"
         },
         {
-          "Item": "TM33 (Water Pulse)",
-          "Quantity": "1",
+          "Item": "Focus Sash",
+          "Quantity": "5",
           "Method": "From Lana after completing the trial"
         },
         {
@@ -3760,8 +5331,8 @@
       ],
       "Items": [
         {
-          "Item": "TM105 (Scale Shot)",
-          "Quantity": "1",
+          "Item": "Lum Berry",
+          "Quantity": "20",
           "Method": "On the ocean floor southeast of the island east of the Pok\u00E9mon Research Lab (CHANGEME!!!)"
         },
         {
@@ -3770,8 +5341,8 @@
           "Method": "In the middle of the island east of the Pok\u00E9mon Research Lab"
         },
         {
-          "Item": "Malamarite",
-          "Quantity": "1",
+          "Item": "Fairy Gem",
+          "Quantity": "20",
           "Method": "On the southeast island"
         }
       ],
@@ -3842,15 +5413,15 @@
     },
     {
       "LocationName": "Route 6",
-      "Weather": "Sun",
-      "Description": "Permanent Harsh Sunlight",
+      "Weather": "Clear",
+      "Description": "",
       "LocationNumber": 34,
       "Shops": [],
       "Trainers": [
         {
           "TrainerId": 529,
           "Trainer": "Jen",
-          "Class": "Teacher",
+          "Class": "Businesswoman",
           "Route": 1,
           "Tags": "Multi Battle, Mandatory",
           "Description": "Multi Battle with (Listed as mandatory, but technically optional as you can go around them through Heahea)"
@@ -3933,8 +5504,8 @@
           "Method": "On the west side, between the breakable rocks (requires Tauros Charge)"
         },
         {
-          "Item": "Sitrus Berry",
-          "Quantity": "10",
+          "Item": "Starf Berry",
+          "Quantity": "5",
           "Method": "In the bare patch between the southwest field of grass and the west edge of the route (hidden)"
         },
         {
@@ -3951,11 +5522,372 @@
       "Description": "Encounters added here.",
       "LocationNumber": 35,
       "Shops": [
-        "2 Trials",
-        "Royal Avenue [TMs]",
-        "Thrifty Megamart, Left [Pok\u00E9 Balls]",
-        "Thrifty Megamart, Middle [Misc]",
-        "Thrifty Megamart, Right [Strange Souvenir]"
+        {
+          "Index": "1",
+          "Item": "Poke Ball",
+          "Price": "$200",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "2",
+          "Item": "Nest Ball",
+          "Price": "$1,000",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "3",
+          "Item": "Heal Ball",
+          "Price": "$100",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "4",
+          "Item": "Heart Scale",
+          "Price": "$10",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "5",
+          "Item": "Max Repel",
+          "Price": "$10",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "6",
+          "Item": "Max Elixir",
+          "Price": "$400",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "7",
+          "Item": "Poke Doll",
+          "Price": "$600",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "8",
+          "Item": "Rare Candy",
+          "Price": "$3,150",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "9",
+          "Item": "Shiny Charm",
+          "Price": "$250,000",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "10",
+          "Item": "Adrenaline Orb (1)",
+          "Price": "$870",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "11",
+          "Item": "Great Ball (1)",
+          "Price": "$600",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "12",
+          "Item": "Escape Rope (1)",
+          "Price": "$180",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "13",
+          "Item": "B.F.F. Heart (2)",
+          "Price": "$3,150",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "14",
+          "Item": "Moldy Cookie (2)",
+          "Price": "$2,650",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "15",
+          "Item": "Net Ball (3)",
+          "Price": "$870",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "16",
+          "Item": "Dusk Ball (3)",
+          "Price": "$1,300",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "17",
+          "Item": "Blue Box (4) remove me",
+          "Price": "$25,000",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "18",
+          "Item": "Pink Box (4) remove me",
+          "Price": "$25,000",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "19",
+          "Item": "Quick Ball (5)",
+          "Price": "$1,500",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "20",
+          "Item": "Ultra Ball (5)",
+          "Price": "$1,200",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "21",
+          "Item": "PP Max (6)",
+          "Price": "$250",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "22",
+          "Item": "Master Ball (7)",
+          "Price": "$100,000",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "23",
+          "Item": "Move Relearner",
+          "Price": "1 Heart Scale",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "24",
+          "Item": "TM07 (Dig)",
+          "Price": "",
+          "ShopName": "Royal Avenue Pokecenter"
+        },
+        {
+          "Index": "25",
+          "Item": "TM11 (Fly)",
+          "Price": "",
+          "ShopName": "Royal Avenue Pokecenter"
+        },
+        {
+          "Index": "26",
+          "Item": "TM18 (Dive)",
+          "Price": "",
+          "ShopName": "Royal Avenue Pokecenter"
+        },
+        {
+          "Index": "27",
+          "Item": "TM37 (Phantom Force)",
+          "Price": "",
+          "ShopName": "Royal Avenue Pokecenter"
+        },
+        {
+          "Index": "28",
+          "Item": "All Type Gems",
+          "Price": "",
+          "ShopName": "Thrifty Megamart"
+        },
+        {
+          "Index": "29",
+          "Item": "Bug Mem.",
+          "Price": "0",
+          "ShopName": "Battle Royal Dome"
+        },
+        {
+          "Index": "30",
+          "Item": "Dark Mem.",
+          "Price": "0",
+          "ShopName": "Battle Royal Dome"
+        },
+        {
+          "Index": "31",
+          "Item": "Dragon Mem.",
+          "Price": "0",
+          "ShopName": "Battle Royal Dome"
+        },
+        {
+          "Index": "32",
+          "Item": "Electric Mem.",
+          "Price": "0",
+          "ShopName": "Battle Royal Dome"
+        },
+        {
+          "Index": "33",
+          "Item": "Fairy Mem.",
+          "Price": "0",
+          "ShopName": "Battle Royal Dome"
+        },
+        {
+          "Index": "34",
+          "Item": "Fighting Mem.",
+          "Price": "0",
+          "ShopName": "Battle Royal Dome"
+        },
+        {
+          "Index": "35",
+          "Item": "Fire Mem.",
+          "Price": "0",
+          "ShopName": "Battle Royal Dome"
+        },
+        {
+          "Index": "36",
+          "Item": "Flying Mem.",
+          "Price": "0",
+          "ShopName": "Battle Royal Dome"
+        },
+        {
+          "Index": "37",
+          "Item": "Ghost Mem.",
+          "Price": "0",
+          "ShopName": "Battle Royal Dome"
+        },
+        {
+          "Index": "38",
+          "Item": "Grass Mem.",
+          "Price": "0",
+          "ShopName": "Battle Royal Dome"
+        },
+        {
+          "Index": "39",
+          "Item": "Ground Mem.",
+          "Price": "0",
+          "ShopName": "Battle Royal Dome"
+        },
+        {
+          "Index": "40",
+          "Item": "Ice Mem.",
+          "Price": "0",
+          "ShopName": "Battle Royal Dome"
+        },
+        {
+          "Index": "41",
+          "Item": "Poison Mem.",
+          "Price": "0",
+          "ShopName": "Battle Royal Dome"
+        },
+        {
+          "Index": "42",
+          "Item": "Psychic Mem.",
+          "Price": "0",
+          "ShopName": "Battle Royal Dome"
+        },
+        {
+          "Index": "43",
+          "Item": "Rock Mem.",
+          "Price": "0",
+          "ShopName": "Battle Royal Dome"
+        },
+        {
+          "Index": "44",
+          "Item": "Steel Mem.",
+          "Price": "0",
+          "ShopName": "Battle Royal Dome"
+        },
+        {
+          "Index": "45",
+          "Item": "Water Mem.",
+          "Price": "0",
+          "ShopName": "Battle Royal Dome"
+        },
+        {
+          "Index": "46",
+          "Item": "Oval Charm",
+          "Price": "1",
+          "ShopName": "Battle Royal Dome"
+        },
+        {
+          "Index": "47",
+          "Item": "Light Ball",
+          "Price": "1",
+          "ShopName": "Battle Royal Dome"
+        },
+        {
+          "Index": "48",
+          "Item": "Douse Drive",
+          "Price": "1",
+          "ShopName": "Battle Royal Dome"
+        },
+        {
+          "Index": "49",
+          "Item": "Shock Drive",
+          "Price": "1",
+          "ShopName": "Battle Royal Dome"
+        },
+        {
+          "Index": "50",
+          "Item": "Burn Drive",
+          "Price": "1",
+          "ShopName": "Battle Royal Dome"
+        },
+        {
+          "Index": "51",
+          "Item": "Chill Drive",
+          "Price": "1",
+          "ShopName": "Battle Royal Dome"
+        },
+        {
+          "Index": "52",
+          "Item": "Thick Club",
+          "Price": "1",
+          "ShopName": "Battle Royal Dome"
+        },
+        {
+          "Index": "53",
+          "Item": "Soul Dew",
+          "Price": "12",
+          "ShopName": "Battle Royal Dome"
+        },
+        {
+          "Index": "54",
+          "Item": "Qualot Berry",
+          "Price": "0",
+          "ShopName": "Battle Royal Dome"
+        },
+        {
+          "Index": "55",
+          "Item": "Tamato Berry",
+          "Price": "0",
+          "ShopName": "Battle Royal Dome"
+        },
+        {
+          "Index": "56",
+          "Item": "Hondew Berry",
+          "Price": "0",
+          "ShopName": "Battle Royal Dome"
+        },
+        {
+          "Index": "57",
+          "Item": "Grepa Berry",
+          "Price": "0",
+          "ShopName": "Battle Royal Dome"
+        },
+        {
+          "Index": "58",
+          "Item": "Kelpsy Berry",
+          "Price": "0",
+          "ShopName": "Battle Royal Dome"
+        },
+        {
+          "Index": "59",
+          "Item": "Pomeg Berry",
+          "Price": "0",
+          "ShopName": "Battle Royal Dome"
+        },
+        {
+          "Index": "60",
+          "Item": "Roto Hatch",
+          "Price": "0",
+          "ShopName": "Battle Royal Dome"
+        },
+        {
+          "Index": "61",
+          "Item": "Roto Prize Money",
+          "Price": "0",
+          "ShopName": "Battle Royal Dome"
+        }
       ],
       "Trainers": [
         {
@@ -4031,13 +5963,13 @@
           "Method": "Held by Babo, a Barboach the player can receive in a trade"
         },
         {
-          "Item": "Meowstite",
-          "Quantity": "1",
+          "Item": "Charti Berry",
+          "Quantity": "20",
           "Method": "In the northwest corner, down the small path"
         },
         {
-          "Item": "Quick Ball",
-          "Quantity": "10",
+          "Item": "Starf Berry",
+          "Quantity": "4",
           "Method": "In the southeast corner, southwest of the Punks (hidden)"
         },
         {
@@ -4066,8 +5998,8 @@
           "Method": "From Youngster Kenway for defeating him"
         },
         {
-          "Item": "Shell Bell",
-          "Quantity": "1",
+          "Item": "Pink Nectar",
+          "Quantity": "3",
           "Method": "South of the well (hidden)"
         },
         {
@@ -4410,8 +6342,144 @@
       "Description": "",
       "LocationNumber": 41,
       "Shops": [
-        "3 Trials",
-        "Route 8 [Misc]"
+        {
+          "Index": "1",
+          "Item": "Poke Ball",
+          "Price": "$200",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "2",
+          "Item": "Nest Ball",
+          "Price": "$1,000",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "3",
+          "Item": "Heal Ball",
+          "Price": "$100",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "4",
+          "Item": "Heart Scale",
+          "Price": "$10",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "5",
+          "Item": "Max Repel",
+          "Price": "$10",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "6",
+          "Item": "Max Elixir",
+          "Price": "$400",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "7",
+          "Item": "Poke Doll",
+          "Price": "$600",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "8",
+          "Item": "Rare Candy",
+          "Price": "$3,150",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "9",
+          "Item": "Shiny Charm",
+          "Price": "$250,000",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "10",
+          "Item": "Adrenaline Orb (1)",
+          "Price": "$870",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "11",
+          "Item": "Great Ball (1)",
+          "Price": "$600",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "12",
+          "Item": "Escape Rope (1)",
+          "Price": "$180",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "13",
+          "Item": "B.F.F. Heart (2)",
+          "Price": "$3,150",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "14",
+          "Item": "Moldy Cookie (2)",
+          "Price": "$2,650",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "15",
+          "Item": "Net Ball (3)",
+          "Price": "$870",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "16",
+          "Item": "Dusk Ball (3)",
+          "Price": "$1,300",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "17",
+          "Item": "Blue Box (4) remove me",
+          "Price": "$25,000",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "18",
+          "Item": "Pink Box (4) remove me",
+          "Price": "$25,000",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "19",
+          "Item": "Quick Ball (5)",
+          "Price": "$1,500",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "20",
+          "Item": "Ultra Ball (5)",
+          "Price": "$1,200",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "21",
+          "Item": "PP Max (6)",
+          "Price": "$250",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "22",
+          "Item": "Master Ball (7)",
+          "Price": "$100,000",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "23",
+          "Item": "Move Relearner",
+          "Price": "1 Heart Scale",
+          "ShopName": "Poke Mart"
+        }
       ],
       "Trainers": [
         {
@@ -4918,6 +6986,14 @@
           "Description": ""
         },
         {
+          "TrainerId": 444,
+          "Trainer": "Grunt Ed",
+          "Class": "Team Skull",
+          "Route": 5,
+          "Tags": "Story, Tag Battle",
+          "Description": "Partnered with Grunt DD in a Tag Battle versus the player and Hau"
+        },
+        {
           "TrainerId": 438,
           "Trainer": "Hau",
           "Class": "Pok\u00E9mon Trainer",
@@ -5017,7 +7093,146 @@
       "Weather": "Clear",
       "Description": "",
       "LocationNumber": 47,
-      "Shops": [],
+      "Shops": [
+        {
+          "Index": "1",
+          "Item": "Poke Ball",
+          "Price": "$200",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "2",
+          "Item": "Nest Ball",
+          "Price": "$1,000",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "3",
+          "Item": "Heal Ball",
+          "Price": "$100",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "4",
+          "Item": "Heart Scale",
+          "Price": "$10",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "5",
+          "Item": "Max Repel",
+          "Price": "$10",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "6",
+          "Item": "Max Elixir",
+          "Price": "$400",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "7",
+          "Item": "Poke Doll",
+          "Price": "$600",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "8",
+          "Item": "Rare Candy",
+          "Price": "$3,150",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "9",
+          "Item": "Shiny Charm",
+          "Price": "$250,000",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "10",
+          "Item": "Adrenaline Orb (1)",
+          "Price": "$870",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "11",
+          "Item": "Great Ball (1)",
+          "Price": "$600",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "12",
+          "Item": "Escape Rope (1)",
+          "Price": "$180",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "13",
+          "Item": "B.F.F. Heart (2)",
+          "Price": "$3,150",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "14",
+          "Item": "Moldy Cookie (2)",
+          "Price": "$2,650",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "15",
+          "Item": "Net Ball (3)",
+          "Price": "$870",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "16",
+          "Item": "Dusk Ball (3)",
+          "Price": "$1,300",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "17",
+          "Item": "Blue Box (4) remove me",
+          "Price": "$25,000",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "18",
+          "Item": "Pink Box (4) remove me",
+          "Price": "$25,000",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "19",
+          "Item": "Quick Ball (5)",
+          "Price": "$1,500",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "20",
+          "Item": "Ultra Ball (5)",
+          "Price": "$1,200",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "21",
+          "Item": "PP Max (6)",
+          "Price": "$250",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "22",
+          "Item": "Master Ball (7)",
+          "Price": "$100,000",
+          "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "23",
+          "Item": "Move Relearner",
+          "Price": "1 Heart Scale",
+          "ShopName": "Poke Mart"
+        }
+      ],
       "Trainers": [
         {
           "TrainerId": 571,
@@ -6721,60 +8936,1096 @@
   ],
   "Shops": [
     {
-      "Name": "1 Trial",
-      "ShopInfo": "Pok\u00E9 Doll, Escape Rope, Shiny Charm, Pok\u00E9 Ball, Heal Ball, Nest Ball, Great Ball, Net Ball, Dusk Ball, Heart Scale, Rare Candy, Adrenaline Orb, Blue Box, Pink Box, B.F.F Heart, Moldy Cookie, Max Repel, Max Elixir, Pok\u00E9 Doll, Escape Rope, Shiny Charm"
+      "Index": "29",
+      "Item": "Bug Mem.",
+      "Price": "0",
+      "ShopName": "Battle Royal Dome"
     },
     {
-      "Name": "2 Trials",
-      "ShopInfo": "Pok\u00E9 Ball, Heal Ball, Nest Ball, Great Ball, Net Ball, Dusk Ball, Quick Ball, Ultra Ball, Heart Scale, Rare Candy, Adrenaline Orb, Blue Box, Pink Box, B.F.F Heart, Moldy Cookie, Max Repel, Max Elixir, Pok\u00E9 Doll, Escape Rope, Shiny Charm, Pok\u00E9 Ball, Heal Ball, Nest Ball, Great Ball, Net Ball, Dusk Ball, Quick Ball, Ultra Ball, Heart Scale, Rare Candy, Adrenaline Orb, PP Max, Blue Box, Pink Box, B.F.F Heart, Moldy Cookie, Max Repel"
+      "Index": "30",
+      "Item": "Dark Mem.",
+      "Price": "0",
+      "ShopName": "Battle Royal Dome"
     },
     {
-      "Name": "3 Trials",
-      "ShopInfo": "Max Elixir, Pok\u00E9 Doll, Escape Rope, Shiny Charm, Master Ball, Pok\u00E9 Ball, Heal Ball, Nest Ball, Great Ball, Net Ball, Dusk Ball, Quick Ball, Ultra Ball, Heart Scale, Rare Candy, Adrenaline Orb, PP Max, Blue Box, Pink Box, B.F.F Heart, Moldy Cookie, Max Repel, Max Elixir, Pok\u00E9 Doll, Escape Rope, Shiny Charm, Sea Incense, Lax Incense, Rose Incense, Pure Incense, Rock Incense, Odd Incense, Luck Incense, Full Incense, Wave Incense, Mental Herb, White Herb, Power Herb, Revival Herb, Cheri Berry, Rawst Berry, Pecha Berry, Chesto Berry, Aspear Berry, Persim Berry, Leppa Berry, Micle Berry, Heat Rock, Damp Rock, Icy Rock, Smooth Rock, Terrain Extender, Mental Herb, Light Clay, Float Stone, Grip Claw, Destiny Knot, Ring Target, Everstone, TM016, TM017, TM020, TM033, TM070, TM007, TM011, TM018, TM037, Helix Fossil, Dome Fossil, Old Amber, Root Fossil, Claw Fossil, Armor Fossil, Skull Fossil, Cover Fossil, Plume Fossil, Sail Fossil, Jaw Fossil, Scope Lens, Metronome, Iron Ball, TM042, TM065, TM069, TM077, TM089, Decidium Z, Incinium Z, Primarium Z, Dragonium Z, Fairium Z, Eevium Z, TM004, TM014, TM015, TM022, TM025, TM034, TM038, TM052, TM068, TM071, TM009, TM040, TM047, TM051, TM078, Fire Stone, Thunder Stone, Water Stone, Leaf Stone, Light Clay, Big Root, King\u2019s Rock, Flame Orb, Toxic Orb, Sharp Beak, Never-Melt Ice, Black Belt, Black Glasses, Metal Coat, Charcoal, Miracle Seed, TM026, TM050, TM060, TM075, TM090, TM048, TM056, TM094, Gyaradosite, Yellow Nectar, Pink Nectar, Red Nectar, Purple Nectar, X Speed, X Attack, X Defense, Guard Spec., Dire Hit, X Accuracy, X Sp. Atk, X Sp. Def, Blue Box, Pink Box, TM026, TM050, TM090, TM094, TM097, TM098, X Speed, X Attack, X Defense, Guard Spec., Dire Hit, X Accuracy, X Sp. Atk, X Sp. Def, Qualot Berry, Tamato Berry, Hondew Berry, Grepa Berry, Kelpsy Berry, Pomeg Berry, Bottle Cap, Gold Bottle Cap"
+      "Index": "31",
+      "Item": "Dragon Mem.",
+      "Price": "0",
+      "ShopName": "Battle Royal Dome"
     },
     {
-      "Name": "Big Wave Beach",
-      "ShopInfo": ""
+      "Index": "32",
+      "Item": "Electric Mem.",
+      "Price": "0",
+      "ShopName": "Battle Royal Dome"
     },
     {
-      "Name": "Hau\u0027oli City [X Items]",
-      "ShopInfo": "Energy Root, Delphoxite, Energy Root, Greninjite X, Energy Root, Greninjite Y, Energy Root, Absolite, Fresh Water, Absolite Z, Fresh Water, Venusaurite, Energy Root, Charizardite X, Energy Root, Charizardite Y, Energy Root, Blastoisinite, Energy Root, Meganiumite, Energy Root, Feraligite, Energy Root, Darmanitanite, Elixir, GalDarmanitanite, Elixir, Lucarionite, Elixir, Lucarionite Z, Elixir, Golurkite, Energy Root, Crabominite, Energy Root, Altarianite, Energy Root, Alakazite, Elixir, Steelixite, Elixir, Sceptilite, Energy Root, Blazikenite, Energy Root, Swampertite, Energy Root, Gyaradosite, Elixir, Medichamite, Energy Root, Sharpedonite, Fresh Water"
+      "Index": "33",
+      "Item": "Fairy Mem.",
+      "Price": "0",
+      "ShopName": "Battle Royal Dome"
     },
     {
-      "Name": "Heahea Beach",
-      "ShopInfo": ""
+      "Index": "34",
+      "Item": "Fighting Mem.",
+      "Price": "0",
+      "ShopName": "Battle Royal Dome"
     },
     {
-      "Name": "Heahea City [TMs]",
-      "ShopInfo": "Aggronite, Elixir, Banettite, Energy Root, Glalitite, Elixir, Froslassite, Elixir, Aerodactylite, Elixir, Slowbronite, Elixir, Clefablite, Energy Root, Raichunite, Energy Root, AloRaichunite, Energy Root, Starminite, Elixir, Skarmorite, Energy Root, Emboarite, Energy Root, Excadrite, Fresh Water, Scolipite, Fresh Water, Scraftinite, Fresh Water, Eelektrossite, Energy Root, Chandelurite, Elixir, Barbaracite, Elixir, Pyroarite, Fresh Water, Dragalgite, Elixir, Hawluchanite, Energy Root, Drampanite, Elixir, Staraptite, Energy Root, Lansat Berry, Pinap Berry, TM016, Lost Item, Ability Urge, GB Sounds, TM046, TM029, Armor Fossil, TM039, Squirt Bottle, TM066, Protector, Relic Crown, Good Rod, Normal Gem, Eevium Z, Ice Mem., Super Rod, Choice Band, Bike, Meowstite, Smooth Rock, Stable Mulch, TM070, TM050, Persim Berry, White Herb, Protein, Power Herb, Journal"
+      "Index": "35",
+      "Item": "Fire Mem.",
+      "Price": "0",
+      "ShopName": "Battle Royal Dome"
     },
     {
-      "Name": "No Trials",
-      "ShopInfo": "Pok\u00E9 Ball, Nest Ball, Heal Ball, Heart Scale, Max Repel, Max Elixir, Pok\u00E9 Doll, Rare Candy, Shiny Charm, Pok\u00E9 Ball, Nest Ball, Heal Ball, Great Ball, Heart Scale, Rare Candy, Adrenaline Orb, Max Repel, Max Elixir, Pok\u00E9 Doll, Escape Rope, Shiny Charm, Pok\u00E9 Ball, Heal Ball, Nest Ball, Great Ball, Heart Scale, Rare Candy, Adrenaline Orb, B.F.F Heart, Moldy Cookie, Max Repel, Max Elixir, Pok\u00E9 Doll, Escape Rope, Shiny Charm, Pok\u00E9 Ball, Heal Ball, Nest Ball, Great Ball, Net Ball, Dusk Ball, Heart Scale, Rare Candy, Adrenaline Orb, B.F.F Heart, Moldy Cookie, Max Repel, Max Elixir"
+      "Index": "36",
+      "Item": "Flying Mem.",
+      "Price": "0",
+      "ShopName": "Battle Royal Dome"
     },
     {
-      "Name": "Route 2 [Misc]",
-      "ShopInfo": "Cameruptite, Fresh Water"
+      "Index": "37",
+      "Item": "Ghost Mem.",
+      "Price": "0",
+      "ShopName": "Battle Royal Dome"
     },
     {
-      "Name": "Route 8 [Misc]",
-      "ShopInfo": "Icium Z Node, Normalium Z, Incinium Z"
+      "Index": "38",
+      "Item": "Grass Mem.",
+      "Price": "0",
+      "ShopName": "Battle Royal Dome"
     },
     {
-      "Name": "Royal Avenue [TMs]",
-      "ShopInfo": "Damp Rock, Light Clay, Nugget"
+      "Index": "39",
+      "Item": "Ground Mem.",
+      "Price": "0",
+      "ShopName": "Battle Royal Dome"
     },
     {
-      "Name": "Thrifty Megamart, Left [Pok\u00E9 Balls]",
-      "ShopInfo": "Thick Club"
+      "Index": "40",
+      "Item": "Ice Mem.",
+      "Price": "0",
+      "ShopName": "Battle Royal Dome"
     },
     {
-      "Name": "Thrifty Megamart, Middle [Misc]",
-      "ShopInfo": "Thick Club, Thick Club, Thick Club, Thick Club, Thick Club, Thick Club, Thick Club, Thick Club, Thick Club, Thick Club, Thick Club, Thick Club, Thick Club"
+      "Index": "41",
+      "Item": "Poison Mem.",
+      "Price": "0",
+      "ShopName": "Battle Royal Dome"
     },
     {
-      "Name": "Thrifty Megamart, Right [Strange Souvenir]",
-      "ShopInfo": "Thick Club, Thick Club, Thick Club"
+      "Index": "42",
+      "Item": "Psychic Mem.",
+      "Price": "0",
+      "ShopName": "Battle Royal Dome"
+    },
+    {
+      "Index": "43",
+      "Item": "Rock Mem.",
+      "Price": "0",
+      "ShopName": "Battle Royal Dome"
+    },
+    {
+      "Index": "44",
+      "Item": "Steel Mem.",
+      "Price": "0",
+      "ShopName": "Battle Royal Dome"
+    },
+    {
+      "Index": "45",
+      "Item": "Water Mem.",
+      "Price": "0",
+      "ShopName": "Battle Royal Dome"
+    },
+    {
+      "Index": "46",
+      "Item": "Oval Charm",
+      "Price": "1",
+      "ShopName": "Battle Royal Dome"
+    },
+    {
+      "Index": "47",
+      "Item": "Light Ball",
+      "Price": "1",
+      "ShopName": "Battle Royal Dome"
+    },
+    {
+      "Index": "48",
+      "Item": "Douse Drive",
+      "Price": "1",
+      "ShopName": "Battle Royal Dome"
+    },
+    {
+      "Index": "49",
+      "Item": "Shock Drive",
+      "Price": "1",
+      "ShopName": "Battle Royal Dome"
+    },
+    {
+      "Index": "50",
+      "Item": "Burn Drive",
+      "Price": "1",
+      "ShopName": "Battle Royal Dome"
+    },
+    {
+      "Index": "51",
+      "Item": "Chill Drive",
+      "Price": "1",
+      "ShopName": "Battle Royal Dome"
+    },
+    {
+      "Index": "52",
+      "Item": "Thick Club",
+      "Price": "1",
+      "ShopName": "Battle Royal Dome"
+    },
+    {
+      "Index": "53",
+      "Item": "Soul Dew",
+      "Price": "12",
+      "ShopName": "Battle Royal Dome"
+    },
+    {
+      "Index": "54",
+      "Item": "Qualot Berry",
+      "Price": "0",
+      "ShopName": "Battle Royal Dome"
+    },
+    {
+      "Index": "55",
+      "Item": "Tamato Berry",
+      "Price": "0",
+      "ShopName": "Battle Royal Dome"
+    },
+    {
+      "Index": "56",
+      "Item": "Hondew Berry",
+      "Price": "0",
+      "ShopName": "Battle Royal Dome"
+    },
+    {
+      "Index": "57",
+      "Item": "Grepa Berry",
+      "Price": "0",
+      "ShopName": "Battle Royal Dome"
+    },
+    {
+      "Index": "58",
+      "Item": "Kelpsy Berry",
+      "Price": "0",
+      "ShopName": "Battle Royal Dome"
+    },
+    {
+      "Index": "59",
+      "Item": "Pomeg Berry",
+      "Price": "0",
+      "ShopName": "Battle Royal Dome"
+    },
+    {
+      "Index": "60",
+      "Item": "Roto Hatch",
+      "Price": "0",
+      "ShopName": "Battle Royal Dome"
+    },
+    {
+      "Index": "61",
+      "Item": "Roto Prize Money",
+      "Price": "0",
+      "ShopName": "Battle Royal Dome"
+    },
+    {
+      "Index": "15",
+      "Item": "AloRaticatite",
+      "Price": "1",
+      "ShopName": "Beach BP Shop"
+    },
+    {
+      "Index": "16",
+      "Item": "Gumshoosite",
+      "Price": "1",
+      "ShopName": "Beach BP Shop"
+    },
+    {
+      "Index": "17",
+      "Item": "Lurantite",
+      "Price": "1",
+      "ShopName": "Beach BP Shop"
+    },
+    {
+      "Index": "18",
+      "Item": "Meowstite",
+      "Price": "1",
+      "ShopName": "Beach BP Shop"
+    },
+    {
+      "Index": "19",
+      "Item": "AloRaticatite",
+      "Price": "1",
+      "ShopName": "Beach BP Shop"
+    },
+    {
+      "Index": "19",
+      "Item": "Sablenite",
+      "Price": "1",
+      "ShopName": "Beach BP Shop"
+    },
+    {
+      "Index": "20",
+      "Item": "Audinite",
+      "Price": "1",
+      "ShopName": "Beach BP Shop"
+    },
+    {
+      "Index": "20",
+      "Item": "Gumshoosite",
+      "Price": "1",
+      "ShopName": "Beach BP Shop"
+    },
+    {
+      "Index": "21",
+      "Item": "Beedrillite",
+      "Price": "1",
+      "ShopName": "Beach BP Shop"
+    },
+    {
+      "Index": "21",
+      "Item": "Lurantite",
+      "Price": "1",
+      "ShopName": "Beach BP Shop"
+    },
+    {
+      "Index": "22",
+      "Item": "Meowstite",
+      "Price": "1",
+      "ShopName": "Beach BP Shop"
+    },
+    {
+      "Index": "22",
+      "Item": "Victreebelite",
+      "Price": "1",
+      "ShopName": "Beach BP Shop"
+    },
+    {
+      "Index": "23",
+      "Item": "Malamarite",
+      "Price": "1",
+      "ShopName": "Beach BP Shop"
+    },
+    {
+      "Index": "23",
+      "Item": "Sablenite",
+      "Price": "1",
+      "ShopName": "Beach BP Shop"
+    },
+    {
+      "Index": "24",
+      "Item": "Audinite",
+      "Price": "1",
+      "ShopName": "Beach BP Shop"
+    },
+    {
+      "Index": "24",
+      "Item": "Chimechite",
+      "Price": "1",
+      "ShopName": "Beach BP Shop"
+    },
+    {
+      "Index": "25",
+      "Item": "Beedrillite",
+      "Price": "1",
+      "ShopName": "Beach BP Shop"
+    },
+    {
+      "Index": "25",
+      "Item": "Excadrite",
+      "Price": "1",
+      "ShopName": "Beach BP Shop"
+    },
+    {
+      "Index": "26",
+      "Item": "Pidgeotite",
+      "Price": "1",
+      "ShopName": "Beach BP Shop"
+    },
+    {
+      "Index": "26",
+      "Item": "Victreebelite",
+      "Price": "1",
+      "ShopName": "Beach BP Shop"
+    },
+    {
+      "Index": "27",
+      "Item": "Latiosite",
+      "Price": "1",
+      "ShopName": "Beach BP Shop"
+    },
+    {
+      "Index": "27",
+      "Item": "Malamarite",
+      "Price": "1",
+      "ShopName": "Beach BP Shop"
+    },
+    {
+      "Index": "28",
+      "Item": "Chimechite",
+      "Price": "1",
+      "ShopName": "Beach BP Shop"
+    },
+    {
+      "Index": "28",
+      "Item": "Latiasite",
+      "Price": "1",
+      "ShopName": "Beach BP Shop"
+    },
+    {
+      "Index": "29",
+      "Item": "Darkranite",
+      "Price": "1",
+      "ShopName": "Beach BP Shop"
+    },
+    {
+      "Index": "29",
+      "Item": "Excadrite",
+      "Price": "1",
+      "ShopName": "Beach BP Shop"
+    },
+    {
+      "Index": "30",
+      "Item": "Pidgeotite",
+      "Price": "1",
+      "ShopName": "Beach BP Shop"
+    },
+    {
+      "Index": "31",
+      "Item": "Latiosite",
+      "Price": "1",
+      "ShopName": "Beach BP Shop"
+    },
+    {
+      "Index": "32",
+      "Item": "Latiasite",
+      "Price": "1",
+      "ShopName": "Beach BP Shop"
+    },
+    {
+      "Index": "33",
+      "Item": "Darkranite",
+      "Price": "1",
+      "ShopName": "Beach BP Shop"
+    },
+    {
+      "Index": "1",
+      "Item": "Tutor: Snore",
+      "Price": "Free",
+      "ShopName": "Big Wave Beach Tutor"
+    },
+    {
+      "Index": "10",
+      "Item": "Tutor: Snowscape",
+      "Price": "Free",
+      "ShopName": "Big Wave Beach Tutor"
+    },
+    {
+      "Index": "11",
+      "Item": "Tutor: Electric Terrain",
+      "Price": "Free",
+      "ShopName": "Big Wave Beach Tutor"
+    },
+    {
+      "Index": "12",
+      "Item": "Tutor: Grassy Terrain",
+      "Price": "Free",
+      "ShopName": "Big Wave Beach Tutor"
+    },
+    {
+      "Index": "13",
+      "Item": "Tutor: Misty Terrain",
+      "Price": "Free",
+      "ShopName": "Big Wave Beach Tutor"
+    },
+    {
+      "Index": "14",
+      "Item": "Tutor: Psychic Terrain",
+      "Price": "Free",
+      "ShopName": "Big Wave Beach Tutor"
+    },
+    {
+      "Index": "2",
+      "Item": "Tutor: Echoed Voice",
+      "Price": "Free",
+      "ShopName": "Big Wave Beach Tutor"
+    },
+    {
+      "Index": "3",
+      "Item": "Tutor: Fling",
+      "Price": "Free",
+      "ShopName": "Big Wave Beach Tutor"
+    },
+    {
+      "Index": "4",
+      "Item": "Tutor: Heal Bell",
+      "Price": "Free",
+      "ShopName": "Big Wave Beach Tutor"
+    },
+    {
+      "Index": "5",
+      "Item": "Tutor: Quash",
+      "Price": "Free",
+      "ShopName": "Big Wave Beach Tutor"
+    },
+    {
+      "Index": "6",
+      "Item": "Tutor: Substitute",
+      "Price": "Free",
+      "ShopName": "Big Wave Beach Tutor"
+    },
+    {
+      "Index": "7",
+      "Item": "Tutor: Sunny Day",
+      "Price": "Free",
+      "ShopName": "Big Wave Beach Tutor"
+    },
+    {
+      "Index": "8",
+      "Item": "Tutor: Rain Dance",
+      "Price": "Free",
+      "ShopName": "Big Wave Beach Tutor"
+    },
+    {
+      "Index": "9",
+      "Item": "Tutor: Sandstorm",
+      "Price": "Free",
+      "ShopName": "Big Wave Beach Tutor"
+    },
+    {
+      "Index": "33",
+      "Item": "Max 1 IV",
+      "Price": "Bottle Cap",
+      "ShopName": "Hau\u0027oli Mall"
+    },
+    {
+      "Index": "34",
+      "Item": "Max ALL IVs",
+      "Price": "Gold Bottle Cap",
+      "ShopName": "Hau\u0027oli Mall"
+    },
+    {
+      "Index": "35",
+      "Item": "Adamant Orb",
+      "Price": "$10,000",
+      "ShopName": "Hau\u0027oli Mall"
+    },
+    {
+      "Index": "36",
+      "Item": "Lustrous Orb",
+      "Price": "$10,000",
+      "ShopName": "Hau\u0027oli Mall"
+    },
+    {
+      "Index": "37",
+      "Item": "Griseous Orb",
+      "Price": "$10,000",
+      "ShopName": "Hau\u0027oli Mall"
+    },
+    {
+      "Index": "38",
+      "Item": "Red Orb",
+      "Price": "$10,000",
+      "ShopName": "Hau\u0027oli Mall"
+    },
+    {
+      "Index": "39",
+      "Item": "Blue Orb",
+      "Price": "$10,000",
+      "ShopName": "Hau\u0027oli Mall"
+    },
+    {
+      "Index": "40",
+      "Item": "Sky Plate",
+      "Price": "$10,000",
+      "ShopName": "Hau\u0027oli Mall"
+    },
+    {
+      "Index": "41",
+      "Item": "Zap Plate",
+      "Price": "$10,000",
+      "ShopName": "Hau\u0027oli Mall"
+    },
+    {
+      "Index": "42",
+      "Item": "Stone Plate",
+      "Price": "$10,000",
+      "ShopName": "Hau\u0027oli Mall"
+    },
+    {
+      "Index": "43",
+      "Item": "Iron Plate",
+      "Price": "$10,000",
+      "ShopName": "Hau\u0027oli Mall"
+    },
+    {
+      "Index": "44",
+      "Item": "Fist Plate",
+      "Price": "$10,000",
+      "ShopName": "Hau\u0027oli Mall"
+    },
+    {
+      "Index": "45",
+      "Item": "Dread Plate",
+      "Price": "$10,000",
+      "ShopName": "Hau\u0027oli Mall"
+    },
+    {
+      "Index": "46",
+      "Item": "Splash Plate",
+      "Price": "$10,000",
+      "ShopName": "Hau\u0027oli Mall"
+    },
+    {
+      "Index": "47",
+      "Item": "Pixie Plate",
+      "Price": "$10,000",
+      "ShopName": "Hau\u0027oli Mall"
+    },
+    {
+      "Index": "48",
+      "Item": "Grass Pledge",
+      "Price": "Free",
+      "ShopName": "Hau\u0027oli Mall Move Tutor"
+    },
+    {
+      "Index": "49",
+      "Item": "Fire Pledge",
+      "Price": "Free",
+      "ShopName": "Hau\u0027oli Mall Move Tutor"
+    },
+    {
+      "Index": "50",
+      "Item": "Water Pledge",
+      "Price": "Free",
+      "ShopName": "Hau\u0027oli Mall Move Tutor"
+    },
+    {
+      "Index": "51",
+      "Item": "Frenzy Plant",
+      "Price": "Free",
+      "ShopName": "Hau\u0027oli Mall Move Tutor"
+    },
+    {
+      "Index": "52",
+      "Item": "Blast Burn",
+      "Price": "Free",
+      "ShopName": "Hau\u0027oli Mall Move Tutor"
+    },
+    {
+      "Index": "53",
+      "Item": "Hydro Cannon",
+      "Price": "Free",
+      "ShopName": "Hau\u0027oli Mall Move Tutor"
+    },
+    {
+      "Index": "24",
+      "Item": "Move Deleter",
+      "Price": "Free",
+      "ShopName": "Hau\u0027oli Pokecenter"
+    },
+    {
+      "Index": "25",
+      "Item": "Cheri Berry",
+      "Price": "$200",
+      "ShopName": "Hau\u0027oli Pokecenter"
+    },
+    {
+      "Index": "26",
+      "Item": "Chesto Berry",
+      "Price": "$200",
+      "ShopName": "Hau\u0027oli Pokecenter"
+    },
+    {
+      "Index": "27",
+      "Item": "Pecha Berry",
+      "Price": "$200",
+      "ShopName": "Hau\u0027oli Pokecenter"
+    },
+    {
+      "Index": "28",
+      "Item": "Rawst Berry",
+      "Price": "$200",
+      "ShopName": "Hau\u0027oli Pokecenter"
+    },
+    {
+      "Index": "29",
+      "Item": "Aspear Berry",
+      "Price": "$200",
+      "ShopName": "Hau\u0027oli Pokecenter"
+    },
+    {
+      "Index": "30",
+      "Item": "Persim Berry",
+      "Price": "$200",
+      "ShopName": "Hau\u0027oli Pokecenter"
+    },
+    {
+      "Index": "31",
+      "Item": "Leppa Berry",
+      "Price": "$200",
+      "ShopName": "Hau\u0027oli Pokecenter"
+    },
+    {
+      "Index": "32",
+      "Item": "Micle Berry",
+      "Price": "$200",
+      "ShopName": "Hau\u0027oli Pokecenter"
+    },
+    {
+      "Index": "1",
+      "Item": "False Swipe",
+      "Price": "0",
+      "ShopName": "Heahea Beach Tutor"
+    },
+    {
+      "Index": "10",
+      "Item": "Tailwind",
+      "Price": "0",
+      "ShopName": "Heahea Beach Tutor"
+    },
+    {
+      "Index": "11",
+      "Item": "Telekinesis",
+      "Price": "0",
+      "ShopName": "Heahea Beach Tutor"
+    },
+    {
+      "Index": "12",
+      "Item": "Magnet Rise",
+      "Price": "0",
+      "ShopName": "Heahea Beach Tutor"
+    },
+    {
+      "Index": "13",
+      "Item": "Tickle",
+      "Price": "0",
+      "ShopName": "Heahea Beach Tutor"
+    },
+    {
+      "Index": "14",
+      "Item": "Confide",
+      "Price": "0",
+      "ShopName": "Heahea Beach Tutor"
+    },
+    {
+      "Index": "15",
+      "Item": "Stealth Rock",
+      "Price": "0",
+      "ShopName": "Heahea Beach Tutor"
+    },
+    {
+      "Index": "16",
+      "Item": "Sticky Web",
+      "Price": "0",
+      "ShopName": "Heahea Beach Tutor"
+    },
+    {
+      "Index": "17",
+      "Item": "Terrain Pulse",
+      "Price": "0",
+      "ShopName": "Heahea Beach Tutor"
+    },
+    {
+      "Index": "18",
+      "Item": "Psychic Noise",
+      "Price": "0",
+      "ShopName": "Heahea Beach Tutor"
+    },
+    {
+      "Index": "2",
+      "Item": "Thief",
+      "Price": "0",
+      "ShopName": "Heahea Beach Tutor"
+    },
+    {
+      "Index": "3",
+      "Item": "Covet",
+      "Price": "0",
+      "ShopName": "Heahea Beach Tutor"
+    },
+    {
+      "Index": "4",
+      "Item": "Smack Down",
+      "Price": "0",
+      "ShopName": "Heahea Beach Tutor"
+    },
+    {
+      "Index": "5",
+      "Item": "Infestation",
+      "Price": "0",
+      "ShopName": "Heahea Beach Tutor"
+    },
+    {
+      "Index": "6",
+      "Item": "Ally Switch",
+      "Price": "0",
+      "ShopName": "Heahea Beach Tutor"
+    },
+    {
+      "Index": "7",
+      "Item": "Embargo",
+      "Price": "0",
+      "ShopName": "Heahea Beach Tutor"
+    },
+    {
+      "Index": "8",
+      "Item": "Gravity",
+      "Price": "0",
+      "ShopName": "Heahea Beach Tutor"
+    },
+    {
+      "Index": "9",
+      "Item": "Double Team",
+      "Price": "0",
+      "ShopName": "Heahea Beach Tutor"
+    },
+    {
+      "Index": "24",
+      "Item": "TM16 (Light Screen)",
+      "Price": "$10,000",
+      "ShopName": "Heahea Pokecenter"
+    },
+    {
+      "Index": "25",
+      "Item": "TM17 (Reflect)",
+      "Price": "$10,000",
+      "ShopName": "Heahea Pokecenter"
+    },
+    {
+      "Index": "26",
+      "Item": "TM20 (Flame Charge)",
+      "Price": "$12,000",
+      "ShopName": "Heahea Pokecenter"
+    },
+    {
+      "Index": "27",
+      "Item": "TM33 (Water Pulse)",
+      "Price": "$15,000",
+      "ShopName": "Heahea Pokecenter"
+    },
+    {
+      "Index": "28",
+      "Item": "TM70 (Cold Snap)",
+      "Price": "$24,000",
+      "ShopName": "Heahea Pokecenter"
+    },
+    {
+      "Index": "24",
+      "Item": "Heat Rock",
+      "Price": "",
+      "ShopName": "Paniola Pokecenter"
+    },
+    {
+      "Index": "25",
+      "Item": "Damp Rock",
+      "Price": "",
+      "ShopName": "Paniola Pokecenter"
+    },
+    {
+      "Index": "26",
+      "Item": "Icy Rock",
+      "Price": "",
+      "ShopName": "Paniola Pokecenter"
+    },
+    {
+      "Index": "27",
+      "Item": "Smooth Rock",
+      "Price": "",
+      "ShopName": "Paniola Pokecenter"
+    },
+    {
+      "Index": "1",
+      "Item": "Poke Ball",
+      "Price": "$200",
+      "ShopName": "Poke Mart"
+    },
+    {
+      "Index": "10",
+      "Item": "Adrenaline Orb (1)",
+      "Price": "$870",
+      "ShopName": "Poke Mart"
+    },
+    {
+      "Index": "11",
+      "Item": "Great Ball (1)",
+      "Price": "$600",
+      "ShopName": "Poke Mart"
+    },
+    {
+      "Index": "12",
+      "Item": "Escape Rope (1)",
+      "Price": "$180",
+      "ShopName": "Poke Mart"
+    },
+    {
+      "Index": "13",
+      "Item": "B.F.F. Heart (2)",
+      "Price": "$3,150",
+      "ShopName": "Poke Mart"
+    },
+    {
+      "Index": "14",
+      "Item": "Moldy Cookie (2)",
+      "Price": "$2,650",
+      "ShopName": "Poke Mart"
+    },
+    {
+      "Index": "15",
+      "Item": "Net Ball (3)",
+      "Price": "$870",
+      "ShopName": "Poke Mart"
+    },
+    {
+      "Index": "16",
+      "Item": "Dusk Ball (3)",
+      "Price": "$1,300",
+      "ShopName": "Poke Mart"
+    },
+    {
+      "Index": "17",
+      "Item": "Blue Box (4) remove me",
+      "Price": "$25,000",
+      "ShopName": "Poke Mart"
+    },
+    {
+      "Index": "18",
+      "Item": "Pink Box (4) remove me",
+      "Price": "$25,000",
+      "ShopName": "Poke Mart"
+    },
+    {
+      "Index": "19",
+      "Item": "Quick Ball (5)",
+      "Price": "$1,500",
+      "ShopName": "Poke Mart"
+    },
+    {
+      "Index": "2",
+      "Item": "Nest Ball",
+      "Price": "$1,000",
+      "ShopName": "Poke Mart"
+    },
+    {
+      "Index": "20",
+      "Item": "Ultra Ball (5)",
+      "Price": "$1,200",
+      "ShopName": "Poke Mart"
+    },
+    {
+      "Index": "21",
+      "Item": "PP Max (6)",
+      "Price": "$250",
+      "ShopName": "Poke Mart"
+    },
+    {
+      "Index": "22",
+      "Item": "Master Ball (7)",
+      "Price": "$100,000",
+      "ShopName": "Poke Mart"
+    },
+    {
+      "Index": "23",
+      "Item": "Move Relearner",
+      "Price": "1 Heart Scale",
+      "ShopName": "Poke Mart"
+    },
+    {
+      "Index": "3",
+      "Item": "Heal Ball",
+      "Price": "$100",
+      "ShopName": "Poke Mart"
+    },
+    {
+      "Index": "4",
+      "Item": "Heart Scale",
+      "Price": "$10",
+      "ShopName": "Poke Mart"
+    },
+    {
+      "Index": "5",
+      "Item": "Max Repel",
+      "Price": "$10",
+      "ShopName": "Poke Mart"
+    },
+    {
+      "Index": "6",
+      "Item": "Max Elixir",
+      "Price": "$400",
+      "ShopName": "Poke Mart"
+    },
+    {
+      "Index": "7",
+      "Item": "Poke Doll",
+      "Price": "$600",
+      "ShopName": "Poke Mart"
+    },
+    {
+      "Index": "8",
+      "Item": "Rare Candy",
+      "Price": "$3,150",
+      "ShopName": "Poke Mart"
+    },
+    {
+      "Index": "9",
+      "Item": "Shiny Charm",
+      "Price": "$250,000",
+      "ShopName": "Poke Mart"
+    },
+    {
+      "Index": "24",
+      "Item": "Ring Target",
+      "Price": "",
+      "ShopName": "Route 2 Pokecenter"
+    },
+    {
+      "Index": "25",
+      "Item": "Gentle Mint",
+      "Price": "",
+      "ShopName": "Route 2 Pokecenter"
+    },
+    {
+      "Index": "26",
+      "Item": "Lax Mint",
+      "Price": "",
+      "ShopName": "Route 2 Pokecenter"
+    },
+    {
+      "Index": "27",
+      "Item": "Mental Herb",
+      "Price": "",
+      "ShopName": "Route 2 Pokecenter"
+    },
+    {
+      "Index": "28",
+      "Item": "Enigma Berry",
+      "Price": "",
+      "ShopName": "Route 2 Pokecenter"
+    },
+    {
+      "Index": "29",
+      "Item": "Kee Berry",
+      "Price": "",
+      "ShopName": "Route 2 Pokecenter"
+    },
+    {
+      "Index": "30",
+      "Item": "Maranga Berry",
+      "Price": "",
+      "ShopName": "Route 2 Pokecenter"
+    },
+    {
+      "Index": "31",
+      "Item": "Jaboca Berry",
+      "Price": "",
+      "ShopName": "Route 2 Pokecenter"
+    },
+    {
+      "Index": "32",
+      "Item": "Rowap Berry",
+      "Price": "",
+      "ShopName": "Route 2 Pokecenter"
+    },
+    {
+      "Index": "33",
+      "Item": "Ganlon Berry",
+      "Price": "",
+      "ShopName": "Route 2 Pokecenter"
+    },
+    {
+      "Index": "34",
+      "Item": "Apicot Berry",
+      "Price": "",
+      "ShopName": "Route 2 Pokecenter"
+    },
+    {
+      "Index": "35",
+      "Item": "Everstone",
+      "Price": "",
+      "ShopName": "Route 2 Pokecenter"
+    },
+    {
+      "Index": "24",
+      "Item": "Snowball",
+      "Price": "",
+      "ShopName": "Route 5 Pokecenter"
+    },
+    {
+      "Index": "25",
+      "Item": "Luminous Moss",
+      "Price": "",
+      "ShopName": "Route 5 Pokecenter"
+    },
+    {
+      "Index": "26",
+      "Item": "Absorb Bulb",
+      "Price": "",
+      "ShopName": "Route 5 Pokecenter"
+    },
+    {
+      "Index": "27",
+      "Item": "Cell Battery",
+      "Price": "",
+      "ShopName": "Route 5 Pokecenter"
+    },
+    {
+      "Index": "28",
+      "Item": "Red Card",
+      "Price": "",
+      "ShopName": "Route 5 Pokecenter"
+    },
+    {
+      "Index": "29",
+      "Item": "Eject Button",
+      "Price": "",
+      "ShopName": "Route 5 Pokecenter"
+    },
+    {
+      "Index": "30",
+      "Item": "Air Balloon",
+      "Price": "",
+      "ShopName": "Route 5 Pokecenter"
+    },
+    {
+      "Index": "31",
+      "Item": "White Herb",
+      "Price": "",
+      "ShopName": "Route 5 Pokecenter"
+    },
+    {
+      "Index": "24",
+      "Item": "TM07 (Dig)",
+      "Price": "",
+      "ShopName": "Royal Avenue Pokecenter"
+    },
+    {
+      "Index": "25",
+      "Item": "TM11 (Fly)",
+      "Price": "",
+      "ShopName": "Royal Avenue Pokecenter"
+    },
+    {
+      "Index": "26",
+      "Item": "TM18 (Dive)",
+      "Price": "",
+      "ShopName": "Royal Avenue Pokecenter"
+    },
+    {
+      "Index": "27",
+      "Item": "TM37 (Phantom Force)",
+      "Price": "",
+      "ShopName": "Royal Avenue Pokecenter"
+    },
+    {
+      "Index": "28",
+      "Item": "All Type Gems",
+      "Price": "",
+      "ShopName": "Thrifty Megamart"
     }
   ]
 }
