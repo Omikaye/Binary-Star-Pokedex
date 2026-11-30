@@ -1045,13 +1045,13 @@
         },
         {
           "Index": "33",
-          "Item": "Max 1 IV",
+          "Item": "Mr. Hyper: Max 1 IV",
           "Price": "Bottle Cap",
           "ShopName": "Hau\u0027oli Mall"
         },
         {
           "Index": "34",
-          "Item": "Max ALL IVs",
+          "Item": "Mr. Hyper: Max ALL IVs",
           "Price": "Gold Bottle Cap",
           "ShopName": "Hau\u0027oli Mall"
         },
@@ -3867,7 +3867,7 @@
     {
       "LocationName": "Tide Song Hotel",
       "Weather": "Clear",
-      "Description": "The Fairium Z can be found here early.",
+      "Description": "This is now a seperate zone than Heahea City. The Fairium Z can be found here early.",
       "LocationNumber": 24,
       "Shops": [],
       "Trainers": [],
@@ -4584,7 +4584,7 @@
           "Index": 14,
           "Species": "Eevee",
           "Tags": "",
-          "Description": "NOTE: DO NOT EVOLVE THIS EEVEE AT LEVEL 1. (It won\u0027t break or crash or anything, but all the Eeveelutions get a lot of level 1 moves, so it will slow you down significantly if you do so.)"
+          "Description": "NOTE: DO NOT EVOLVE THIS EEVEE AT LEVEL 1. (It won\u0027t break or crash or anything, but all the Eeveelutions get a lot of level 1 moves, so it will slow you down significantly if you do so.) | Also, the NPC in the back of the daycare will give you a stone to evolve your new Eevee with."
         }
       ]
     },
@@ -6018,7 +6018,7 @@
           "Method": "From the Black Belt with Tigrudo the Incineroar if the player has TM62 (Acrobatics)"
         },
         {
-          "Item": "TM08 (Close Combat)",
+          "Item": "TM05 (Brick Break)",
           "Quantity": "1",
           "Method": "After helping the Incineroar Black Belt; from a Black Belt with Macho \u0027Mon the Machamp in exchange for a Coba Berry"
         },
@@ -6130,12 +6130,12 @@
           "Method": "At the end of the rocky path in the far north of the beach (requires Lapras Paddle or Sharpedo Jet)"
         },
         {
-          "Item": "King\u0027s Rock",
-          "Quantity": "1",
+          "Item": "Shuca Berry",
+          "Quantity": "20",
           "Method": "At the bottom of the water in the northeast, near Swimmer Casey (requires Lapras Paddle or Sharpedo Jet)"
         },
         {
-          "Item": "TM32 (Bulldoze)",
+          "Item": "TM75 (Drill Run)",
           "Quantity": "1",
           "Method": "On the island, west of the fishing spot (requires Lapras Paddle or Sharpedo Jet)"
         }
@@ -6345,133 +6345,133 @@
         {
           "Index": "1",
           "Item": "Poke Ball",
-          "Price": "$200",
+          "Price": "",
           "ShopName": "Poke Mart"
         },
         {
           "Index": "2",
           "Item": "Nest Ball",
-          "Price": "$1,000",
+          "Price": "",
           "ShopName": "Poke Mart"
         },
         {
           "Index": "3",
           "Item": "Heal Ball",
-          "Price": "$100",
+          "Price": "",
           "ShopName": "Poke Mart"
         },
         {
           "Index": "4",
           "Item": "Heart Scale",
-          "Price": "$10",
+          "Price": "",
           "ShopName": "Poke Mart"
         },
         {
           "Index": "5",
           "Item": "Max Repel",
-          "Price": "$10",
+          "Price": "",
           "ShopName": "Poke Mart"
         },
         {
           "Index": "6",
           "Item": "Max Elixir",
-          "Price": "$400",
+          "Price": "",
           "ShopName": "Poke Mart"
         },
         {
           "Index": "7",
           "Item": "Poke Doll",
-          "Price": "$600",
+          "Price": "",
           "ShopName": "Poke Mart"
         },
         {
           "Index": "8",
           "Item": "Rare Candy",
-          "Price": "$3,150",
+          "Price": "",
           "ShopName": "Poke Mart"
         },
         {
           "Index": "9",
           "Item": "Shiny Charm",
-          "Price": "$250,000",
+          "Price": "",
           "ShopName": "Poke Mart"
         },
         {
           "Index": "10",
           "Item": "Adrenaline Orb (1)",
-          "Price": "$870",
+          "Price": "",
           "ShopName": "Poke Mart"
         },
         {
           "Index": "11",
           "Item": "Great Ball (1)",
-          "Price": "$600",
+          "Price": "",
           "ShopName": "Poke Mart"
         },
         {
           "Index": "12",
           "Item": "Escape Rope (1)",
-          "Price": "$180",
+          "Price": "",
           "ShopName": "Poke Mart"
         },
         {
           "Index": "13",
           "Item": "B.F.F. Heart (2)",
-          "Price": "$3,150",
+          "Price": "",
           "ShopName": "Poke Mart"
         },
         {
           "Index": "14",
           "Item": "Moldy Cookie (2)",
-          "Price": "$2,650",
+          "Price": "",
           "ShopName": "Poke Mart"
         },
         {
           "Index": "15",
           "Item": "Net Ball (3)",
-          "Price": "$870",
+          "Price": "",
           "ShopName": "Poke Mart"
         },
         {
           "Index": "16",
           "Item": "Dusk Ball (3)",
-          "Price": "$1,300",
+          "Price": "",
           "ShopName": "Poke Mart"
         },
         {
           "Index": "17",
           "Item": "Blue Box (4) remove me",
-          "Price": "$25,000",
+          "Price": "",
           "ShopName": "Poke Mart"
         },
         {
           "Index": "18",
           "Item": "Pink Box (4) remove me",
-          "Price": "$25,000",
+          "Price": "",
           "ShopName": "Poke Mart"
         },
         {
           "Index": "19",
           "Item": "Quick Ball (5)",
-          "Price": "$1,500",
+          "Price": "",
           "ShopName": "Poke Mart"
         },
         {
           "Index": "20",
           "Item": "Ultra Ball (5)",
-          "Price": "$1,200",
+          "Price": "",
           "ShopName": "Poke Mart"
         },
         {
           "Index": "21",
           "Item": "PP Max (6)",
-          "Price": "$250",
+          "Price": "",
           "ShopName": "Poke Mart"
         },
         {
           "Index": "22",
           "Item": "Master Ball (7)",
-          "Price": "$100,000",
+          "Price": "",
           "ShopName": "Poke Mart"
         },
         {
@@ -6479,6 +6479,72 @@
           "Item": "Move Relearner",
           "Price": "1 Heart Scale",
           "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "24",
+          "Item": "Helix Fossil",
+          "Price": "",
+          "ShopName": "Route 8 Pokecenter"
+        },
+        {
+          "Index": "25",
+          "Item": "Dome Fossil",
+          "Price": "",
+          "ShopName": "Route 8 Pokecenter"
+        },
+        {
+          "Index": "26",
+          "Item": "Old Amber",
+          "Price": "",
+          "ShopName": "Route 8 Pokecenter"
+        },
+        {
+          "Index": "27",
+          "Item": "Root Fossil",
+          "Price": "",
+          "ShopName": "Route 8 Pokecenter"
+        },
+        {
+          "Index": "28",
+          "Item": "Claw Fossil",
+          "Price": "",
+          "ShopName": "Route 8 Pokecenter"
+        },
+        {
+          "Index": "29",
+          "Item": "Armor Fossil",
+          "Price": "",
+          "ShopName": "Route 8 Pokecenter"
+        },
+        {
+          "Index": "30",
+          "Item": "Skull Fossil",
+          "Price": "",
+          "ShopName": "Route 8 Pokecenter"
+        },
+        {
+          "Index": "31",
+          "Item": "Cover Fossil",
+          "Price": "",
+          "ShopName": "Route 8 Pokecenter"
+        },
+        {
+          "Index": "32",
+          "Item": "Plume Fossil",
+          "Price": "",
+          "ShopName": "Route 8 Pokecenter"
+        },
+        {
+          "Index": "33",
+          "Item": "Sail Fossil",
+          "Price": "",
+          "ShopName": "Route 8 Pokecenter"
+        },
+        {
+          "Index": "34",
+          "Item": "Jaw Fossil",
+          "Price": "",
+          "ShopName": "Route 8 Pokecenter"
         }
       ],
       "Trainers": [
@@ -6639,8 +6705,8 @@
           "Method": "On the north side of the road opposite a field of grass, in the corner formed by the elevated land"
         },
         {
-          "Item": "Victreebelite",
-          "Quantity": "1",
+          "Item": "Liechi Berry",
+          "Quantity": "20",
           "Method": "South of the field of grass on the south side of the east-west stretch of road"
         },
         {
@@ -6649,7 +6715,7 @@
           "Method": "At road level in the corner southeast of the Berry tree (hidden)"
         },
         {
-          "Item": "Wacan Berry",
+          "Item": "Colbur Berry",
           "Quantity": "20",
           "Method": "At the north end of the narrow field of grass west of the Berry tree"
         },
@@ -6657,16 +6723,6 @@
           "Item": "Moon Ball",
           "Quantity": "10",
           "Method": "On the north face of a rock to the north of the Pok\u00E9mon Center (hidden)"
-        },
-        {
-          "Item": "Ring Target",
-          "Quantity": "10",
-          "Method": "In the open box on the east end of the trailer at the Fossil Restoration Center (hidden)"
-        },
-        {
-          "Item": "Zoom Lens",
-          "Quantity": "1",
-          "Method": "Behind the trailer at the Fossil Restoration Center"
         },
         {
           "Item": "Lum Berry",
@@ -6679,7 +6735,7 @@
           "Method": "Held by Arbo, an Arbok the player can receive in a trade"
         },
         {
-          "Item": "Coba Berry",
+          "Item": "Babiri Berry",
           "Quantity": "20",
           "Method": "Behind the Roadside Motel"
         },
@@ -6694,7 +6750,7 @@
           "Method": "From Ace Trainer Eileen for defeating her"
         },
         {
-          "Item": "TM53 (Energy Ball)",
+          "Item": "Salamencite",
           "Quantity": "1",
           "Method": "On a cliff accessible through the cave in the east area of Lush Jungle (requires Machamp Shove)"
         },
@@ -6737,7 +6793,18 @@
       "Shops": [],
       "Trainers": [],
       "WildEncounters": [],
-      "Items": [],
+      "Items": [
+        {
+          "Item": "Ring Target",
+          "Quantity": "10",
+          "Method": "In the open box on the east end of the trailer at the Fossil Restoration Center (hidden)"
+        },
+        {
+          "Item": "Zoom Lens",
+          "Quantity": "1",
+          "Method": "Behind the trailer at the Fossil Restoration Center"
+        }
+      ],
       "Statics": [
         {
           "Type": "Gifts",
@@ -6821,7 +6888,7 @@
     {
       "LocationName": "Lush Jungle",
       "Weather": "Rain",
-      "Description": "Add 2 trainers here for during the trial battles. Permanent Rain.",
+      "Description": "Add 3 trainers here for during the trial battles. (Lana, Mallow, and Kiawe) Permanent Rain.",
       "LocationNumber": 43,
       "Shops": [],
       "Trainers": [
@@ -6858,7 +6925,113 @@
           "Encounters": "Oranguru [10%] (Passimian), Passimian [10%] (Oranguru), Lurantis [15%] (Fomantis), Steenee [15%] (Bounsweet), Pinsir [10%] (Heracross, Scyther), Sudowoodo [10%] (Bonsly), Tropius [10%] (Chatot), Vivillon 17 [10%] (Butterfree, Beautifly, Dustox), Vespiquen [5%] (Combee, Beedrill), Beedrill [5%] (Combee, Vespiquen) | Weather S.O.S: Castform, Goomy"
         }
       ],
-      "Items": [],
+      "Items": [
+        {
+          "Item": "Forage Bag",
+          "Quantity": "1",
+          "Method": "Central area, from Mallow upon starting her trial"
+        },
+        {
+          "Item": "Big Mushroom",
+          "Quantity": "6",
+          "Method": "Central area, near the mushrooms growing west of the entrance (hidden)"
+        },
+        {
+          "Item": "Power Herb",
+          "Quantity": "20",
+          "Method": "Central area, at the end of a narrow path on the east just before the north area entrance"
+        },
+        {
+          "Item": "White Herb",
+          "Quantity": "20",
+          "Method": "Central area, behind the grass in the northeast corner (hidden)"
+        },
+        {
+          "Item": "Big Root",
+          "Quantity": "1",
+          "Method": "Central area, in the nook opposite the grass in the northeast corner"
+        },
+        {
+          "Item": "Petaya Berry",
+          "Quantity": "20",
+          "Method": "Northwest area, on the south side of the rock surrounded by grass"
+        },
+        {
+          "Item": "Shed Shell",
+          "Quantity": "1",
+          "Method": "North area, among the curled fronds in the corner of the hillock north of the entrance (hidden)"
+        },
+        {
+          "Item": "Mental Herb",
+          "Quantity": "20",
+          "Method": "North area, in the grass clearing near the southwest bush (hidden)"
+        },
+        {
+          "Item": "Salac Berry",
+          "Quantity": "20",
+          "Method": "North area, at the end of the path"
+        },
+        {
+          "Item": "TM86 (Giga Drain)",
+          "Quantity": "1",
+          "Method": "North of the northwest area, via the tunnel through a tree on the west side of the north area"
+        },
+        {
+          "Item": "Coba Berry",
+          "Quantity": "20",
+          "Method": "East area, north of the Machamp block"
+        },
+        {
+          "Item": "Heal Powder",
+          "Quantity": "lu",
+          "Method": "East area, southwest of the Machamp block (hidden)"
+        },
+        {
+          "Item": "TM90 (Zen Headbutt)",
+          "Quantity": "1",
+          "Method": "Central area, above the ledge east of the entrance, accessed through the east area"
+        },
+        {
+          "Item": "Hasty Mint",
+          "Quantity": "1",
+          "Method": "From Kiawe for beating him during the trial"
+        },
+        {
+          "Item": "Naive Mint",
+          "Quantity": "1",
+          "Method": "From Lana for beating her during the trial"
+        },
+        {
+          "Item": "Grassium Z Node",
+          "Quantity": "1",
+          "Method": "From Mallow for completing the trial"
+        },
+        {
+          "Item": "Serious Mint",
+          "Quantity": "1",
+          "Method": "From Mallow after completing the trial"
+        },
+        {
+          "Item": "Leftovers",
+          "Quantity": "1",
+          "Method": "From Mallow after completing the trial"
+        },
+        {
+          "Item": "TM67 (Smart Strike)",
+          "Quantity": "From Professor Kukui after completing the trial",
+          "Method": "From Professor Kukui after completing the trial"
+        },
+        {
+          "Item": "Green Petal",
+          "Quantity": "From Mallow after defeating herUS/LanaUM during Mina\u0027s trial",
+          "Method": "From Mallow after defeating herUS/LanaUM during Mina\u0027s trial"
+        },
+        {
+          "Item": "Blue Petal",
+          "Quantity": "From Lana after defeating herUM/MallowUS during Mina\u0027s trial",
+          "Method": "From Lana after defeating herUM/MallowUS during Mina\u0027s trial"
+        }
+      ],
       "Statics": [
         {
           "Type": "Statics",
@@ -6927,7 +7100,18 @@
           "Encounters": "Pinsir [10%] (Scyther, Scizor, Kleavor), Sneasel 1 [10%] (Sneasel, Weavile 1, Sneasler), Snorunt [10%] (Glalie, Froslass), Swoobat [10%] (Woobat), Sandslash 1 [10%] (Sandshrew 1, Sandslash, Sandshrew), Throh [10%] (Sawk), Sawk [10%] (Throh), Passimian [10%] (Oranguru), Oranguru [10%] (Passimian), Delibird [10%] (Dunsparce, Dudunsparce)"
         }
       ],
-      "Items": [],
+      "Items": [
+        {
+          "Item": "Comet Shard",
+          "Quantity": "1",
+          "Method": "In the cave beyond the east area, in the southeast of the cave (requires Machamp Shove)"
+        },
+        {
+          "Item": "Oval Charm",
+          "Quantity": "1",
+          "Method": "In the cave beyond the east area, in front of a large rock in the southeast corner (requires Machamp Shove) (hidden)"
+        }
+      ],
       "Statics": []
     },
     {
@@ -7034,7 +7218,48 @@
           "Encounters": "Diglett 1 [10%] (Diglett, Dugtrio 1, Dugtrio), Larvitar [10%] (Pupitar), Diglett [10%] (Diglett 1, Dugtrio, Dugtrio 1), Golett [10%] (Woobat, Swoobat), Dunsparce [10%] (Onix), Graveler [10%] (Graveler 1, Geodude, Geodude 1), Ferroseed [10%] (Togedemaru), Druddigon [10%] (Fraxure), Sandshrew [10%] (Sandshrew 1, Sandslash, Sandslash 1), Deino [10%] (Noibat, Zweilous) | Weather S.O.S: Diglett, Diglett 1"
         }
       ],
-      "Items": [],
+      "Items": [
+        {
+          "Item": "Figy Berry",
+          "Quantity": "20",
+          "Method": "Down the east branch of the tunnel, behind Worker Frank"
+        },
+        {
+          "Item": "Charti Berry",
+          "Quantity": "10",
+          "Method": "Between a pair of rocks near the entrance in the west branch of the tunnel (hidden)"
+        },
+        {
+          "Item": "Nugget",
+          "Quantity": "2",
+          "Method": "Between a pair of rocks opposite the foot of the stairs down the west branch of the tunnel (hidden)"
+        },
+        {
+          "Item": "TM50 (Razor Wind)",
+          "Quantity": "1",
+          "Method": "Down the west branch of the tunnel at the end of the path on the north side of the stairs (requires Tauros Charge)"
+        },
+        {
+          "Item": "Assault Vest",
+          "Quantity": "1",
+          "Method": "Next to a wheelbarrow up the stairs down the west branch of the tunnel"
+        },
+        {
+          "Item": "Nugget",
+          "Quantity": "1",
+          "Method": "In front of a box in the large open area up the stairs down the west branch of the tunnel (hidden)"
+        },
+        {
+          "Item": "Quiet Mint",
+          "Quantity": "1",
+          "Method": "From Hau after defeating the Team Skull Grunts"
+        },
+        {
+          "Item": "Brave Mint",
+          "Quantity": "1",
+          "Method": "From Hau after defeating the Team Skull Grunts"
+        }
+      ],
       "Statics": []
     },
     {
@@ -7077,7 +7302,33 @@
           "Encounters": "Alomomola [5%], Omastar [15%], Kabutops [15%], Cradily [15%], Armaldo [15%], Carracosta [15%], Relicanth [20%]"
         }
       ],
-      "Items": [],
+      "Items": [
+        {
+          "Item": "Mega Ring",
+          "Quantity": "1",
+          "Method": "From Looker upon entering the route for the first time"
+        },
+        {
+          "Item": "Cherish Ball",
+          "Quantity": "30",
+          "Method": "On the coast, east of Fisherman Mike"
+        },
+        {
+          "Item": "Moldy Cookie",
+          "Quantity": "1",
+          "Method": "On the coast, in front of a rock northwest of Fisherman Mike (hidden)"
+        },
+        {
+          "Item": "$100,000 total",
+          "Quantity": "From the Police Officer behind the station desk for apprehending the Ditto Five",
+          "Method": "From the Police Officer behind the station desk for apprehending the Ditto Five"
+        },
+        {
+          "Item": "Houndoominite",
+          "Quantity": "From the Police Officer behind the station desk for apprehending all five members of the Ditto Five",
+          "Method": "From the Police Officer behind the station desk for apprehending all five members of the Ditto Five"
+        }
+      ],
       "Statics": [
         {
           "Type": "Statics",
@@ -7231,6 +7482,186 @@
           "Item": "Move Relearner",
           "Price": "1 Heart Scale",
           "ShopName": "Poke Mart"
+        },
+        {
+          "Index": "24",
+          "Item": "Weakness Policy",
+          "Price": "",
+          "ShopName": "Konikoni Reusables"
+        },
+        {
+          "Index": "25",
+          "Item": "Focus Sash",
+          "Price": "",
+          "ShopName": "Konikoni Reusables"
+        },
+        {
+          "Index": "26",
+          "Item": "Berry Juice",
+          "Price": "",
+          "ShopName": "Konikoni Reusables"
+        },
+        {
+          "Index": "27",
+          "Item": "Air Balloon",
+          "Price": "",
+          "ShopName": "Konikoni Reusables"
+        },
+        {
+          "Index": "28",
+          "Item": "White Herb",
+          "Price": "",
+          "ShopName": "Konikoni Reusables"
+        },
+        {
+          "Index": "29",
+          "Item": "Power Herb",
+          "Price": "",
+          "ShopName": "Konikoni Reusables"
+        },
+        {
+          "Index": "30",
+          "Item": "Mental Herb",
+          "Price": "",
+          "ShopName": "Konikoni Reusables"
+        },
+        {
+          "Index": "31",
+          "Item": "Iron Ball",
+          "Price": "",
+          "ShopName": "Konikoni Reusables"
+        },
+        {
+          "Index": "32",
+          "Item": "TM09",
+          "Price": "",
+          "ShopName": "Konikoni TMs"
+        },
+        {
+          "Index": "33",
+          "Item": "TM40",
+          "Price": "",
+          "ShopName": "Konikoni TMs"
+        },
+        {
+          "Index": "34",
+          "Item": "TM47",
+          "Price": "",
+          "ShopName": "Konikoni TMs"
+        },
+        {
+          "Index": "35",
+          "Item": "TM51",
+          "Price": "",
+          "ShopName": "Konikoni TMs"
+        },
+        {
+          "Index": "36",
+          "Item": "TM78",
+          "Price": "",
+          "ShopName": "Konikoni TMs"
+        },
+        {
+          "Index": "37",
+          "Item": "Grassy Seed",
+          "Price": "",
+          "ShopName": "Konikoni Seeds"
+        },
+        {
+          "Index": "38",
+          "Item": "Electric Seed",
+          "Price": "",
+          "ShopName": "Konikoni Seeds"
+        },
+        {
+          "Index": "39",
+          "Item": "Psychic Seed",
+          "Price": "",
+          "ShopName": "Konikoni Seeds"
+        },
+        {
+          "Index": "40",
+          "Item": "Misty Seed",
+          "Price": "",
+          "ShopName": "Konikoni Seeds"
+        },
+        {
+          "Index": "41",
+          "Item": "Absorb Bulb",
+          "Price": "",
+          "ShopName": "Konikoni Junk"
+        },
+        {
+          "Index": "42",
+          "Item": "Snowball",
+          "Price": "",
+          "ShopName": "Konikoni Junk"
+        },
+        {
+          "Index": "43",
+          "Item": "Luminous Moss",
+          "Price": "",
+          "ShopName": "Konikoni Junk"
+        },
+        {
+          "Index": "44",
+          "Item": "Cell Battery",
+          "Price": "",
+          "ShopName": "Konikoni Junk"
+        },
+        {
+          "Index": "45",
+          "Item": "Fast Ball",
+          "Price": "",
+          "ShopName": "Konikoni Pokeballs"
+        },
+        {
+          "Index": "46",
+          "Item": "Level Ball",
+          "Price": "",
+          "ShopName": "Konikoni Pokeballs"
+        },
+        {
+          "Index": "47",
+          "Item": "Lure Ball",
+          "Price": "",
+          "ShopName": "Konikoni Pokeballs"
+        },
+        {
+          "Index": "48",
+          "Item": "Heavy Ball",
+          "Price": "",
+          "ShopName": "Konikoni Pokeballs"
+        },
+        {
+          "Index": "49",
+          "Item": "Love Ball",
+          "Price": "",
+          "ShopName": "Konikoni Pokeballs"
+        },
+        {
+          "Index": "50",
+          "Item": "Friend Ball",
+          "Price": "",
+          "ShopName": "Konikoni Pokeballs"
+        },
+        {
+          "Index": "51",
+          "Item": "Moon Ball",
+          "Price": "",
+          "ShopName": "Konikoni Pokeballs"
+        },
+        {
+          "Index": "52",
+          "Item": "Premier Ball",
+          "Price": "",
+          "ShopName": "Konikoni Pokeballs"
+        },
+        {
+          "Index": "53",
+          "Item": "Cherish Ball",
+          "Price": "",
+          "ShopName": "Konikoni Pokeballs"
         }
       ],
       "Trainers": [
@@ -7244,7 +7675,93 @@
         }
       ],
       "WildEncounters": [],
-      "Items": [],
+      "Items": [
+        {
+          "Item": "Money",
+          "Quantity": "$5,000",
+          "Method": "From an Aether Foundation Employee in the Pok\u00E9mon Center if the player has Natu registered in their Pok\u00E9dex"
+        },
+        {
+          "Item": "Careful Mint",
+          "Quantity": "1",
+          "Method": "From Olivia\u0027s Probopass after entering her store"
+        },
+        {
+          "Item": "Impish Mint",
+          "Quantity": "1",
+          "Method": "From Olivia\u0027s Probopass after entering her store"
+        },
+        {
+          "Item": "Bold Mint",
+          "Quantity": "1",
+          "Method": "From Olivia\u0027s Probopass after entering her store"
+        },
+        {
+          "Item": "Calm Mint",
+          "Quantity": "1",
+          "Method": "From Olivia\u0027s Probopass after entering her store"
+        },
+        {
+          "Item": "Gold Bottle Cap",
+          "Quantity": "5",
+          "Method": "From the Collector in Olivia\u0027s jewelry store, if the player has a Diancie in their party"
+        },
+        {
+          "Item": "Comet Shard",
+          "Quantity": "2",
+          "Method": "From Office Worker Dugal for defeating him using a Z-Move"
+        },
+        {
+          "Item": "Eviolite",
+          "Quantity": "1",
+          "Method": "Behind a bench at Lighthouse Point in the north of the city"
+        },
+        {
+          "Item": "Big Nugget",
+          "Quantity": "2",
+          "Method": "From the girl at Lighthouse Point in the north of the city if the player has an Alolan Dugtrio in their party"
+        },
+        {
+          "Item": "Comet Shard",
+          "Quantity": "4",
+          "Method": "From the girl at Lighthouse Point in the north of the city a day after she\u0027s given the player a Dire Hit, if the player has honey blond hair"
+        },
+        {
+          "Item": "Big Pearl",
+          "Quantity": "8",
+          "Method": "On the hill south of the Advanced Tips sign, accessible from Diglett\u0027s Tunnel (hidden) (requires Machamp Shove)"
+        },
+        {
+          "Item": "TM08 (Close Combat)",
+          "Quantity": "1",
+          "Method": "Next to the lighthouse in the northeast, accessible from Diglett\u0027s Tunnel (requires Machamp Shove)"
+        },
+        {
+          "Item": "Whipped Dream",
+          "Quantity": "1",
+          "Method": "From a Punk Girl in the restaurant, after becoming Champion"
+        },
+        {
+          "Item": "Sachet",
+          "Quantity": "1",
+          "Method": "From a Punk Girl in the restaurant, after becoming Champion"
+        },
+        {
+          "Item": "Dragon Fang",
+          "Quantity": "1",
+          "Method": "From a Cook on the second floor of the restaurant, after becoming Champion"
+        },
+        {
+          "Item": "Deep Sea Tooth",
+          "Quantity": "1",
+          "Method": "From Lana after defeating her during the post-game"
+        },
+        {
+          "Item": "Deep Sea Scale",
+          "Quantity": "1",
+          "Method": "From Lana after defeating her during the post-game"
+        }
+      ],
       "Statics": [
         {
           "Type": "Statics",
@@ -7333,7 +7850,48 @@
           "Encounters": "Misdreavus [10%] (Murkrow), Gourgeist [10%] (Gourgeist 1, Gourgeist 2, Gourgeist 3, Pumpkaboo 1, Pumpkaboo 2, Pumpkaboo 3, Pumpkaboo), Yamask [10%] (Cofagrigus, Yamask 1, Runerigus), Doublade [10%] (Honedge), Baltoy [10%] (Grumpig), Mimikyu [10%] (Mimikyu 1, Pikachu 8, Pikachu 5, Pikachu 7, Pikachu 6), Vulpix [10%] (Vulpix 1, Ninetales, Ninetales 1), Absol [10%] (Liepard), Spiritomb [10%] (Dusclops), Murkrow [10%] (Misdreavus)"
         }
       ],
-      "Items": [],
+      "Items": [
+        {
+          "Item": "Lum Berry",
+          "Quantity": "20",
+          "Method": "In front of the gravestone east of the Rockruff (hidden)"
+        },
+        {
+          "Item": "Adrenaline Orb",
+          "Quantity": "20",
+          "Method": "In front of the gravestone northwest of Preschooler Liam (hidden)"
+        },
+        {
+          "Item": "Mago Berry",
+          "Quantity": "20",
+          "Method": "At the end of the deadend path in the southeast corner of the maze, east of Preschooler Liam"
+        },
+        {
+          "Item": "Eject Button",
+          "Quantity": "20",
+          "Method": "In front of the gravestone in the northwest corner (hidden)"
+        },
+        {
+          "Item": "Quick Ball",
+          "Quantity": "10",
+          "Method": "Among a small cluster of plants growing west of Madame Sayuri (hidden)"
+        },
+        {
+          "Item": "Figy Berry",
+          "Quantity": "20",
+          "Method": "Above a ledge on the west side"
+        },
+        {
+          "Item": "TM60 (Dragon Pulse)",
+          "Quantity": "1",
+          "Method": "In front of the gravestone in the northeast corner of the maze"
+        },
+        {
+          "Item": "Hyper Potion",
+          "Quantity": "",
+          "Method": "In the east, at the end of a path behind a line of trees on the east side of the area"
+        }
+      ],
       "Statics": []
     },
     {
@@ -7391,7 +7949,28 @@
           "Encounters": "Carracosta [10%], Omastar [10%], Kabutops [10%], Cradily [10%], Armaldo [10%], Relicanth [25%], Dhelmise [25%]"
         }
       ],
-      "Items": [],
+      "Items": [
+        {
+          "Item": "TM61 (Will-o-Wisp)",
+          "Quantity": "1",
+          "Method": "At the north end of the coast on the east"
+        },
+        {
+          "Item": "TIny Mushroom",
+          "Quantity": "7",
+          "Method": "In the middle of the northeast field of grass (regenerates) (hidden)"
+        },
+        {
+          "Item": "Tiny Mushroom",
+          "Quantity": "13",
+          "Method": "In the middle of the centermost field of grass (hidden)"
+        },
+        {
+          "Item": "Big Mushroom",
+          "Quantity": "3",
+          "Method": "In the north end of the northwest field of grass (hidden)"
+        }
+      ],
       "Statics": []
     },
     {
@@ -7411,7 +7990,18 @@
         }
       ],
       "WildEncounters": [],
-      "Items": [],
+      "Items": [
+        {
+          "Item": "Rockium Z",
+          "Quantity": "1",
+          "Method": "From Olivia for defeating her in the grand trial"
+        },
+        {
+          "Item": "TM72 (Rock Slide)",
+          "Quantity": "1",
+          "Method": "From Olivia for defeating her in the grand trial"
+        }
+      ],
       "Statics": []
     },
     {
@@ -9399,13 +9989,13 @@
     },
     {
       "Index": "33",
-      "Item": "Max 1 IV",
+      "Item": "Mr. Hyper: Max 1 IV",
       "Price": "Bottle Cap",
       "ShopName": "Hau\u0027oli Mall"
     },
     {
       "Index": "34",
-      "Item": "Max ALL IVs",
+      "Item": "Mr. Hyper: Max ALL IVs",
       "Price": "Gold Bottle Cap",
       "ShopName": "Hau\u0027oli Mall"
     },
@@ -9716,6 +10306,186 @@
       "ShopName": "Heahea Pokecenter"
     },
     {
+      "Index": "41",
+      "Item": "Absorb Bulb",
+      "Price": "",
+      "ShopName": "Konikoni Junk"
+    },
+    {
+      "Index": "42",
+      "Item": "Snowball",
+      "Price": "",
+      "ShopName": "Konikoni Junk"
+    },
+    {
+      "Index": "43",
+      "Item": "Luminous Moss",
+      "Price": "",
+      "ShopName": "Konikoni Junk"
+    },
+    {
+      "Index": "44",
+      "Item": "Cell Battery",
+      "Price": "",
+      "ShopName": "Konikoni Junk"
+    },
+    {
+      "Index": "45",
+      "Item": "Fast Ball",
+      "Price": "",
+      "ShopName": "Konikoni Pokeballs"
+    },
+    {
+      "Index": "46",
+      "Item": "Level Ball",
+      "Price": "",
+      "ShopName": "Konikoni Pokeballs"
+    },
+    {
+      "Index": "47",
+      "Item": "Lure Ball",
+      "Price": "",
+      "ShopName": "Konikoni Pokeballs"
+    },
+    {
+      "Index": "48",
+      "Item": "Heavy Ball",
+      "Price": "",
+      "ShopName": "Konikoni Pokeballs"
+    },
+    {
+      "Index": "49",
+      "Item": "Love Ball",
+      "Price": "",
+      "ShopName": "Konikoni Pokeballs"
+    },
+    {
+      "Index": "50",
+      "Item": "Friend Ball",
+      "Price": "",
+      "ShopName": "Konikoni Pokeballs"
+    },
+    {
+      "Index": "51",
+      "Item": "Moon Ball",
+      "Price": "",
+      "ShopName": "Konikoni Pokeballs"
+    },
+    {
+      "Index": "52",
+      "Item": "Premier Ball",
+      "Price": "",
+      "ShopName": "Konikoni Pokeballs"
+    },
+    {
+      "Index": "53",
+      "Item": "Cherish Ball",
+      "Price": "",
+      "ShopName": "Konikoni Pokeballs"
+    },
+    {
+      "Index": "24",
+      "Item": "Weakness Policy",
+      "Price": "",
+      "ShopName": "Konikoni Reusables"
+    },
+    {
+      "Index": "25",
+      "Item": "Focus Sash",
+      "Price": "",
+      "ShopName": "Konikoni Reusables"
+    },
+    {
+      "Index": "26",
+      "Item": "Berry Juice",
+      "Price": "",
+      "ShopName": "Konikoni Reusables"
+    },
+    {
+      "Index": "27",
+      "Item": "Air Balloon",
+      "Price": "",
+      "ShopName": "Konikoni Reusables"
+    },
+    {
+      "Index": "28",
+      "Item": "White Herb",
+      "Price": "",
+      "ShopName": "Konikoni Reusables"
+    },
+    {
+      "Index": "29",
+      "Item": "Power Herb",
+      "Price": "",
+      "ShopName": "Konikoni Reusables"
+    },
+    {
+      "Index": "30",
+      "Item": "Mental Herb",
+      "Price": "",
+      "ShopName": "Konikoni Reusables"
+    },
+    {
+      "Index": "31",
+      "Item": "Iron Ball",
+      "Price": "",
+      "ShopName": "Konikoni Reusables"
+    },
+    {
+      "Index": "37",
+      "Item": "Grassy Seed",
+      "Price": "",
+      "ShopName": "Konikoni Seeds"
+    },
+    {
+      "Index": "38",
+      "Item": "Electric Seed",
+      "Price": "",
+      "ShopName": "Konikoni Seeds"
+    },
+    {
+      "Index": "39",
+      "Item": "Psychic Seed",
+      "Price": "",
+      "ShopName": "Konikoni Seeds"
+    },
+    {
+      "Index": "40",
+      "Item": "Misty Seed",
+      "Price": "",
+      "ShopName": "Konikoni Seeds"
+    },
+    {
+      "Index": "32",
+      "Item": "TM09",
+      "Price": "",
+      "ShopName": "Konikoni TMs"
+    },
+    {
+      "Index": "33",
+      "Item": "TM40",
+      "Price": "",
+      "ShopName": "Konikoni TMs"
+    },
+    {
+      "Index": "34",
+      "Item": "TM47",
+      "Price": "",
+      "ShopName": "Konikoni TMs"
+    },
+    {
+      "Index": "35",
+      "Item": "TM51",
+      "Price": "",
+      "ShopName": "Konikoni TMs"
+    },
+    {
+      "Index": "36",
+      "Item": "TM78",
+      "Price": "",
+      "ShopName": "Konikoni TMs"
+    },
+    {
       "Index": "24",
       "Item": "Heat Rock",
       "Price": "",
@@ -9742,7 +10512,19 @@
     {
       "Index": "1",
       "Item": "Poke Ball",
+      "Price": "",
+      "ShopName": "Poke Mart"
+    },
+    {
+      "Index": "1",
+      "Item": "Poke Ball",
       "Price": "$200",
+      "ShopName": "Poke Mart"
+    },
+    {
+      "Index": "10",
+      "Item": "Adrenaline Orb (1)",
+      "Price": "",
       "ShopName": "Poke Mart"
     },
     {
@@ -9754,7 +10536,19 @@
     {
       "Index": "11",
       "Item": "Great Ball (1)",
+      "Price": "",
+      "ShopName": "Poke Mart"
+    },
+    {
+      "Index": "11",
+      "Item": "Great Ball (1)",
       "Price": "$600",
+      "ShopName": "Poke Mart"
+    },
+    {
+      "Index": "12",
+      "Item": "Escape Rope (1)",
+      "Price": "",
       "ShopName": "Poke Mart"
     },
     {
@@ -9766,7 +10560,19 @@
     {
       "Index": "13",
       "Item": "B.F.F. Heart (2)",
+      "Price": "",
+      "ShopName": "Poke Mart"
+    },
+    {
+      "Index": "13",
+      "Item": "B.F.F. Heart (2)",
       "Price": "$3,150",
+      "ShopName": "Poke Mart"
+    },
+    {
+      "Index": "14",
+      "Item": "Moldy Cookie (2)",
+      "Price": "",
       "ShopName": "Poke Mart"
     },
     {
@@ -9778,7 +10584,19 @@
     {
       "Index": "15",
       "Item": "Net Ball (3)",
+      "Price": "",
+      "ShopName": "Poke Mart"
+    },
+    {
+      "Index": "15",
+      "Item": "Net Ball (3)",
       "Price": "$870",
+      "ShopName": "Poke Mart"
+    },
+    {
+      "Index": "16",
+      "Item": "Dusk Ball (3)",
+      "Price": "",
       "ShopName": "Poke Mart"
     },
     {
@@ -9790,7 +10608,19 @@
     {
       "Index": "17",
       "Item": "Blue Box (4) remove me",
+      "Price": "",
+      "ShopName": "Poke Mart"
+    },
+    {
+      "Index": "17",
+      "Item": "Blue Box (4) remove me",
       "Price": "$25,000",
+      "ShopName": "Poke Mart"
+    },
+    {
+      "Index": "18",
+      "Item": "Pink Box (4) remove me",
+      "Price": "",
       "ShopName": "Poke Mart"
     },
     {
@@ -9802,7 +10632,19 @@
     {
       "Index": "19",
       "Item": "Quick Ball (5)",
+      "Price": "",
+      "ShopName": "Poke Mart"
+    },
+    {
+      "Index": "19",
+      "Item": "Quick Ball (5)",
       "Price": "$1,500",
+      "ShopName": "Poke Mart"
+    },
+    {
+      "Index": "2",
+      "Item": "Nest Ball",
+      "Price": "",
       "ShopName": "Poke Mart"
     },
     {
@@ -9814,13 +10656,31 @@
     {
       "Index": "20",
       "Item": "Ultra Ball (5)",
+      "Price": "",
+      "ShopName": "Poke Mart"
+    },
+    {
+      "Index": "20",
+      "Item": "Ultra Ball (5)",
       "Price": "$1,200",
       "ShopName": "Poke Mart"
     },
     {
       "Index": "21",
       "Item": "PP Max (6)",
+      "Price": "",
+      "ShopName": "Poke Mart"
+    },
+    {
+      "Index": "21",
+      "Item": "PP Max (6)",
       "Price": "$250",
+      "ShopName": "Poke Mart"
+    },
+    {
+      "Index": "22",
+      "Item": "Master Ball (7)",
+      "Price": "",
       "ShopName": "Poke Mart"
     },
     {
@@ -9838,7 +10698,19 @@
     {
       "Index": "3",
       "Item": "Heal Ball",
+      "Price": "",
+      "ShopName": "Poke Mart"
+    },
+    {
+      "Index": "3",
+      "Item": "Heal Ball",
       "Price": "$100",
+      "ShopName": "Poke Mart"
+    },
+    {
+      "Index": "4",
+      "Item": "Heart Scale",
+      "Price": "",
       "ShopName": "Poke Mart"
     },
     {
@@ -9850,7 +10722,19 @@
     {
       "Index": "5",
       "Item": "Max Repel",
+      "Price": "",
+      "ShopName": "Poke Mart"
+    },
+    {
+      "Index": "5",
+      "Item": "Max Repel",
       "Price": "$10",
+      "ShopName": "Poke Mart"
+    },
+    {
+      "Index": "6",
+      "Item": "Max Elixir",
+      "Price": "",
       "ShopName": "Poke Mart"
     },
     {
@@ -9862,13 +10746,31 @@
     {
       "Index": "7",
       "Item": "Poke Doll",
+      "Price": "",
+      "ShopName": "Poke Mart"
+    },
+    {
+      "Index": "7",
+      "Item": "Poke Doll",
       "Price": "$600",
       "ShopName": "Poke Mart"
     },
     {
       "Index": "8",
       "Item": "Rare Candy",
+      "Price": "",
+      "ShopName": "Poke Mart"
+    },
+    {
+      "Index": "8",
+      "Item": "Rare Candy",
       "Price": "$3,150",
+      "ShopName": "Poke Mart"
+    },
+    {
+      "Index": "9",
+      "Item": "Shiny Charm",
+      "Price": "",
       "ShopName": "Poke Mart"
     },
     {
@@ -9996,6 +10898,72 @@
       "Item": "White Herb",
       "Price": "",
       "ShopName": "Route 5 Pokecenter"
+    },
+    {
+      "Index": "24",
+      "Item": "Helix Fossil",
+      "Price": "",
+      "ShopName": "Route 8 Pokecenter"
+    },
+    {
+      "Index": "25",
+      "Item": "Dome Fossil",
+      "Price": "",
+      "ShopName": "Route 8 Pokecenter"
+    },
+    {
+      "Index": "26",
+      "Item": "Old Amber",
+      "Price": "",
+      "ShopName": "Route 8 Pokecenter"
+    },
+    {
+      "Index": "27",
+      "Item": "Root Fossil",
+      "Price": "",
+      "ShopName": "Route 8 Pokecenter"
+    },
+    {
+      "Index": "28",
+      "Item": "Claw Fossil",
+      "Price": "",
+      "ShopName": "Route 8 Pokecenter"
+    },
+    {
+      "Index": "29",
+      "Item": "Armor Fossil",
+      "Price": "",
+      "ShopName": "Route 8 Pokecenter"
+    },
+    {
+      "Index": "30",
+      "Item": "Skull Fossil",
+      "Price": "",
+      "ShopName": "Route 8 Pokecenter"
+    },
+    {
+      "Index": "31",
+      "Item": "Cover Fossil",
+      "Price": "",
+      "ShopName": "Route 8 Pokecenter"
+    },
+    {
+      "Index": "32",
+      "Item": "Plume Fossil",
+      "Price": "",
+      "ShopName": "Route 8 Pokecenter"
+    },
+    {
+      "Index": "33",
+      "Item": "Sail Fossil",
+      "Price": "",
+      "ShopName": "Route 8 Pokecenter"
+    },
+    {
+      "Index": "34",
+      "Item": "Jaw Fossil",
+      "Price": "",
+      "ShopName": "Route 8 Pokecenter"
     },
     {
       "Index": "24",
